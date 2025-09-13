@@ -16,7 +16,7 @@ Methodologically, I am trained in behavioral experimentation and computational a
 News
 ---
 - **Sept 2025** 🎓: Started teaching assistantship for *COGS 20001: Mind, Brain & Meaning*  
-- **Mar 2025** 🧠: Began research assistantship with Yuan Chang Leong at the [Computational Affective and Social Neuroscience Laboratory](https://mcnlab.uchicago.edu)  
+- **Mar 2025** 🧠: Began research assistantship with Dr. Yuan Chang Leong at the [Computational Affective and Social Neuroscience Laboratory](https://mcnlab.uchicago.edu)  
 - **May 2024** 🎉: Graduated magna cum laude from Tulane University with dual degrees in Psychology and Finance  
 - **Jan 2024** 🤖: Began research assistantship with [Dr. Eugina Leung](https://freeman.tulane.edu/faculty-research/marketing/eugina-leung) on human–AI collaboration in workplace conflict resolution  
 - **May 2023** 📊: Began research and teaching assistantship with [Dr. Yumei He](https://freeman.tulane.edu/faculty-research/management-science/yumei-he): served as teaching assistant for Business Analytics and conducted research on GenAI adoption and labor-market efficiency modeling  
