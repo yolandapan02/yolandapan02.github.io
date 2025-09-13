@@ -13,8 +13,6 @@ My recent work investigates how emotional arousal shapes what people remember, h
 
 Methodologically, I am trained in behavioral experimentation and computational approaches (machine learning, large language models, natural language processing, and Bayesian modeling). I aim to use these tools to study how people construct, share, and sometimes misalign mental models in social and collaborative contexts.
 
-I previously earned dual degrees in Psychology and Finance from Tulane University, graduating magna cum laude.
-
 News
 ---
 - **Sept 2025** 🎓: Started teaching assistantship for *COGS 20001: Mind, Brain & Meaning*  
