@@ -25,8 +25,8 @@ author:
   # Biographic information
   avatar           : "profile-s.png"
   name             : "Xinyue (Yolanda) Pan"
-  pronouns         : "she/her/hers"  
-  bio              : "MACSS @ UChicago • memory, emotion, conversation"
+  pronouns         : # "she/her/hers"  
+  bio              : "MACSS @ UChicago"
   location         : "Chicago, IL"
   employer         : "University of Chicago"
   uri              : # URL
