@@ -41,3 +41,22 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* Custom overrides for Life page */
+.page.life-full .page__content {
+  max-width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.page.life-full .page__content img {
+  width: 100vw !important;   /* full viewport width */
+  height: auto !important;
+  display: block;
+  margin: 0 auto;
+}
+
+.page.life-full .page__title,
+.page.life-full .page__meta,
+.page.life-full .page__lead {
+  display: none !important;  /* hide title/date/meta */
