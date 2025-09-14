@@ -91,46 +91,42 @@
   margin: 0;
 }
 
-/* ===== Full-width 3-box row ===== */
+/* ===== Full-width bands (3 evenly spaced boxes) ===== */
 .life-bands {
-  /* bleed edge-to-edge like the hero */
   width: 100vw;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
 
   display: flex;
-  justify-content: center;   /* center the row */
-  gap: 48px;                 /* bigger space between boxes */
-  padding: 40px 0 80px;      /* spacing above and below */
+  justify-content: space-evenly;   /* equal gaps on all sides */
+  align-items: stretch;
+  padding: 24px 0 60px;            /* breathing room top/bottom */
   background: #fff;
 }
 
 .band {
-  flex: 0 1 280px;           /* each box ~280px wide, shrink if small screen */
-  min-height: 20vh;          /* a bit shorter than before */
-  border-radius: 16px;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: clamp(16px, 2vw, 22px);
-  color: #fff;
-
+  flex: 1;                         /* make all 3 boxes same width */
+  max-width: 300px;                /* prevent overly wide cards */
+  margin: 0 12px;                  /* small extra breathing space */
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
 
-  box-shadow: 0 10px 30px rgba(0,0,0,.12);
-  transition: transform .18s ease, box-shadow .18s ease;
-}
+  min-height: 26vh;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: clamp(18px, 2.2vw, 26px);
+  color: #fff;
 
-.band:hover {
-  transform: translateY(-6px) scale(1.01);
-  filter: brightness(.96);
-  box-shadow: 0 16px 40px rgba(0,0,0,.16);
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
 }
-/* keyboard focus */
-.band:focus-visible {
-  box-shadow: 0 0 0 3px #fff, 0 0 0 6px rgba(0,0,0,.35);
+.band:hover {
+  transform: translateY(-6px) scale(1.02);
+  filter: brightness(.95);
+  box-shadow: 0 16px 40px rgba(0,0,0,.18);
 }
 
 /* Colors per card */
@@ -138,11 +134,11 @@
 .band.travel  { background: #4caf4f83; } /* green  */
 .band.random  { background: #3f51b57b; } /* blue   */
 
-/* Responsive: stack on smaller screens */
+/* Responsive wrap */
 @media (max-width: 900px) {
-  .life-bands { flex-wrap: wrap; gap: 24px; }
-  .band { flex: 1 1 260px; }
+  .life-bands { flex-wrap: wrap; justify-content: center; }
+  .band { flex: 1 1 40%; margin: 12px; }
 }
 @media (max-width: 600px) {
-  .band { min-height: 18vh; }
+  .band { flex: 1 1 100%; margin: 12px 0; min-height: 22vh; }
 }
