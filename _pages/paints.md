@@ -9,13 +9,10 @@ author_profile: true
 <style>
   .gallery-grid{
     display: grid;
-    grid-template-columns: repeat(4, 1fr); /* 4 per row */
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
     gap: 20px;
   }
 
-  @media (max-width: 1200px){
-    .gallery-grid{ grid-template-columns: repeat(3, 1fr); }
-  }
   @media (max-width: 900px){
     .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
   }
@@ -61,6 +58,7 @@ author_profile: true
     font-style: italic;
   }
 </style>
+
 
 <div class="gallery-grid">
   <div class="photo-item">
