@@ -16,10 +16,3 @@ redirect_from:
     </h1>
   </div>
 </div>
-
-<!-- Title sits ABOVE the hero image -->
-<div class="life-title">
-  <h1>Snapshots of Yolanda’s Life</h1>
-</div>
-
-<div style="width:100vw;height:100vh;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:url('/images/clipart-notext.png') center/cover no-repeat;background-color:#fff;"></div>
