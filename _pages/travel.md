@@ -1,7 +1,7 @@
 ---
 permalink: /travel/
 title: "✈️ Travel & Places"
-author_profile: true
+author_profile: false
 sidebar: false 
 ---
 This site is a work in progress...
