@@ -42,11 +42,11 @@
     "vendor/font-awesome/brands"
 ;
 
-// ================================
-// Custom overrides for Life page
-// ================================
+/* ================================
+   Fullscreen Life page overrides
+   ================================ */
 
-// Remove default content width and padding so the image can span full screen
+/* Remove theme padding/width so the hero can span the viewport */
 .page.life-full .page__inner-wrap,
 .page.life-full .page__content,
 .page.life-full .layout--single,
@@ -57,23 +57,34 @@
   margin: 0 !important;
 }
 
-// Remove default margins for inner elements
+/* Remove default margins on content children */
 .page.life-full .page__content > * {
   margin: 0 !important;
 }
 
-// Force the hero image (if using <img>) to cover the full viewport
-.page.life-full .page__content img {
-  width: 100vw !important;
-  height: 100vh !important;
-  object-fit: cover; /* "cover" fills the screen but may crop; "contain" fits without cropping */
-  display: block;
-  margin: 0 auto;
-}
-
-// Hide page title, metadata, and lead text for a clean look
+/* Hide page title/meta for a clean, poster-like look */
 .page.life-full .page__title,
 .page.life-full .page__meta,
 .page.life-full .page__lead {
   display: none !important;
+}
+
+/* The full-screen hero background */
+.page.life-full .life-hero {
+  width: 100vw;
+  height: 100vh;                        /* first screen = full viewport */
+  margin-left: calc(50% - 50vw);        /* bleed to edges */
+  margin-right: calc(50% - 50vw);
+
+  background-image: url('/images/clipart.png');  /* <-- update if your image lives elsewhere */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;               /* fill screen (may crop). Use 'contain' to avoid cropping */
+}
+
+/* Tweak height for small screens if your top nav is taller */
+@media (max-width: 768px) {
+  .page.life-full .life-hero {
+    height: 100vh;
+  }
 }
