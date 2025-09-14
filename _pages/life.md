@@ -11,7 +11,10 @@ redirect_from:
 ---
 <div class="life-hero">
   <div class="life-hero__overlay">
-    <h1>Welcome to Snapshots of Yolanda’s Life</h1>
+    <h1>
+      <span class="welcome">Welcome</span>
+      <span class="tagline">Snapshots of Yolanda’s Life</span>
+    </h1>
   </div>
 </div>
 

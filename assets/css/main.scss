@@ -61,21 +61,17 @@
 .page.life-full .page__meta,
 .page.life-full .page__lead { display: none !important; }
 
-/* Fullscreen hero (baby-blue behind the collage) */
+/* Fullscreen hero for Life page */
 .life-hero {
   position: relative;
   width: 100vw;
   height: 100vh;
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
-  background-image: url('/images/clipart-notext.png'); /* path ok per your link */
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: contain;   /* use 'cover' if you prefer full fill + cropping */
-  background-color: #e6f2ff;  /* baby blue around transparent edges */
+  background: url('/images/clipart-notext.png') center/cover no-repeat;
 }
 
-/* Centered heading; no dark overlay block */
+/* Overlay text centered */
 .life-hero__overlay {
   position: absolute;
   inset: 0;
@@ -83,14 +79,13 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 0 2rem;
-  background: none;           /* keep the collage bright */
 }
 
+/* Big, clean heading */
 .life-hero__overlay h1 {
-  margin: 0;
-  font-size: clamp(32px, 6vw, 72px);
+  font-size: clamp(48px, 8vw, 100px); /* responsive, much bigger */
   font-weight: 800;
-  color: #1a2a44;             /* deep navy for contrast on baby blue */
-  text-shadow: 0 3px 14px rgba(0,0,0,0.18); /* subtle lift over busy spots */
+  color: #fff;                         /* white text */
+  text-shadow: 0 6px 20px rgba(0,0,0,0.6); /* makes it readable on the collage */
+  margin: 0;
 }
