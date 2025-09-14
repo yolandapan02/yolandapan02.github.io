@@ -54,8 +54,8 @@ author_profile: true
   </div>
 
   <div class="photo-item">
-    <a href="/images/paints/Peony.png">
-      <img src="/images/paints/Peony.png" alt="Peony." class="photo-thumbnail">
+    <a href="/images/paints/peony.png">
+      <img src="/images/paints/peony.png" alt="Peony." class="photo-thumbnail">
     </a>
     <p><i>Peony</i></p>
   </div>
