@@ -106,14 +106,14 @@
 
 .band {
   flex: 1;                         /* make all 3 boxes same width */
-  max-width: 300px;                /* prevent overly wide cards */
+  max-width: 325px;                /* prevent overly wide cards */
   margin: 0 12px;                  /* small extra breathing space */
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
 
-  min-height: 26vh;
+  min-height: 18vh;
   border-radius: 16px;
   text-decoration: none;
   font-weight: 800;
