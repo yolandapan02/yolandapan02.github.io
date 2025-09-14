@@ -42,7 +42,11 @@
     "vendor/font-awesome/brands"
 ;
 
-/* Custom overrides for Life page */
+// ================================
+// Custom overrides for Life page
+// ================================
+
+// Remove default content width and padding so the image can span full screen
 .page.life-full .page__inner-wrap,
 .page.life-full .page__content,
 .page.life-full .layout--single,
@@ -53,18 +57,23 @@
   margin: 0 !important;
 }
 
+// Remove default margins for inner elements
 .page.life-full .page__content > * {
   margin: 0 !important;
 }
 
+// Force the hero image (if using <img>) to cover the full viewport
 .page.life-full .page__content img {
   width: 100vw !important;
   height: 100vh !important;
-  object-fit: cover; /* contain 或 cover：铺满且可能裁切 */ 
+  object-fit: cover; /* "cover" fills the screen but may crop; "contain" fits without cropping */
   display: block;
   margin: 0 auto;
 }
 
+// Hide page title, metadata, and lead text for a clean look
 .page.life-full .page__title,
 .page.life-full .page__meta,
-.page.life-full .page__lead { display: none !important; }
+.page.life-full .page__lead {
+  display: none !important;
+}

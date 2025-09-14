@@ -9,4 +9,5 @@ header: false      # removes header blocks
 redirect_from:
   - "/life.html"
 ---
-![Yolanda collage](/images/clipart.png)
+
+<div class="life-hero" role="img" aria-label="Yolanda collage"></div>
