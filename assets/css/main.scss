@@ -81,11 +81,12 @@
   text-align: center;
 }
 
+
 /* Big, clean heading */
 .life-hero__overlay h1 {
   font-size: clamp(48px, 8vw, 100px); /* responsive, much bigger */
   font-weight: 800;
-  color: #fff;                         /* white text */
-  text-shadow: 0 6px 20px rgba(0,0,0,0.6); /* makes it readable on the collage */
+  color: #000000;                         /* white text */
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.952); /* makes it readable on the collage */
   margin: 0;
 }
