@@ -1,7 +1,7 @@
 ---
 layout: gallery
 permalink: /paints/
-title: "Pantings"
+title: "🎨 Painting & Sketches"
 author_profile: true
 ---
 # 🎨 Painting & Sketches
