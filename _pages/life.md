@@ -18,9 +18,9 @@ redirect_from:
   </div>
 </div>
 
-<!-- NEW: Three boxes section below -->
-<div class="life-boxes">
-  <a href="/life/paints" class="box paints">🎨 Painting & Sketches</a>
-  <a href="/life/travel" class="box travel">✈️ Travel & Places</a>
-  <a href="/life/random" class="box random">✨ Can Be Anything</a>
+<!-- Full-width 3-box section -->
+<div class="life-bands">
+  <a href="/life/paints"  class="band paints">🎨 Painting & Sketches</a>
+  <a href="/life/travel"  class="band travel">✈️ Travel & Places</a>
+  <a href="/life/random"  class="band random">✨ Can Be Anything</a>
 </div>

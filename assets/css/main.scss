@@ -91,35 +91,52 @@
   margin: 0;
 }
 
-/* Three boxes section */
-.life-boxes {
+/* ===== Full-width bands (3 boxes) ===== */
+.life-bands {
+  /* bleed to the edges */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;                 /* space between cards */
+  padding: 12px 12px 48px;   /* a little breathing room */
+  background: #fff;          /* section bg (change if you like) */
+}
+
+.band {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
-  gap: 1.5rem;
-  padding: 3rem 2rem;
-  background: #fff; /* light gray background to separate from hero */
-}
-
-.life-boxes .box {
-  flex: 1 1 240px; /* responsive sizing */
   text-align: center;
-  padding: 2rem 1.5rem;
-  border-radius: 12px;
-  font-size: 1.3rem;
-  font-weight: 600;
-  color: #fff;
+
+  min-height: 28vh;          /* nice tall cards; tweak as you like */
+  border-radius: 16px;
   text-decoration: none;
-  transition: transform 0.2s ease, background 0.3s ease;
+  font-weight: 800;
+  font-size: clamp(18px, 2.4vw, 28px);
+  color: #fff;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+.band:hover {
+  transform: translateY(-6px) scale(1.01);
+  filter: brightness(.95);
+  box-shadow: 0 16px 40px rgba(0,0,0,.16);
 }
 
-/* Individual colors */
-.life-boxes .paints { background: #ff8a42aa; }   /* orange */
-.life-boxes .travel { background: #4caf4f78; }   /* green */
-.life-boxes .random { background: #3f51b5a0; }   /* blue */
+/* Colors per card */
+.band.paints  { background: #ff8a427e; } /* orange */
+.band.travel  { background: #4caf4f83; } /* green  */
+.band.random  { background: #3f51b57b; } /* blue   */
 
-/* Hover effect */
-.life-boxes .box:hover {
-  transform: translateY(-6px);
-  filter: brightness(0.9);
+/* Responsive wraps */
+@media (max-width: 900px) {
+  .life-bands { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .life-bands { grid-template-columns: 1fr; }
+  .band { min-height: 22vh; }
 }
