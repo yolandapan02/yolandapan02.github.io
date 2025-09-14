@@ -1,8 +1,6 @@
 ---
 permalink: /random/
-title: "✈️ Travel & Places"
+title: "Random"
 author_profile: true
 ---
-
-# Random
 This site is a work in progress...

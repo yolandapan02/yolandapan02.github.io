@@ -4,8 +4,58 @@ permalink: /paints/
 title: "Pantings"
 author_profile: true
 ---
+# 🎨 Painting & Sketches
+<style>
+  /* Scope so theme can't fight it */
+  .y-gallery .gallery-grid{
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    align-items: start;
+  }
+  .y-gallery .gallery-grid > *{ min-width: 0; }
 
-# Pantings
+  .y-gallery .photo-item{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+    text-align:center;
+    padding-bottom:8px;
+    overflow: hidden;
+  }
+
+  /* square tile */
+  .y-gallery .photo-frame{
+    width:100%;
+    aspect-ratio: 1 / 1;
+    overflow:hidden;
+    border-radius:8px;
+    position:relative;
+    background:#000;
+  }
+
+  /* default: square crop */
+  .y-gallery .photo-thumbnail{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    transition: transform .25s ease, object-fit .25s ease;
+    border-radius:8px;
+    display:block;
+  }
+
+  /* hover: show original proportions, slightly bigger */
+  .y-gallery .photo-item:hover .photo-thumbnail{
+    object-fit: contain;
+    transform: scale(1.05);
+  }
+
+  .y-gallery .photo-item p{
+    margin:8px 0 0;
+    font-style:italic;
+    font-size:.95em;
+  }
+</style>
 
 <section class="y-gallery">
   <div class="gallery-grid">
