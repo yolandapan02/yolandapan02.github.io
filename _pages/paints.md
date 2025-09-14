@@ -4,37 +4,48 @@ permalink: /life/paints/
 title: "Pantings"
 author_profile: true
 ---
+# Pantings
 
 <style>
   .gallery-grid{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 per row */
+    gap: 20px;
     align-items: start;
   }
-  .photo-item{
-    background: #fff;
-    border-radius: 12px;
-    padding: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,.06);
+
+  /* Responsive fallbacks */
+  @media (max-width: 1200px){
+    .gallery-grid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
-  .photo-item a{ display:block; }
-  .photo-thumbnail{
-    width: 100%;
-    height: 220px;             /* set a consistent tile height */
-    object-fit: cover;         /* crop nicely */
-    border-radius: 8px;
-    display: block;
+  @media (max-width: 900px){
+    .gallery-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-  .photo-item p{
-    margin: 8px 0 0;
-    text-align: center;
-    font-style: italic;
+  @media (max-width: 560px){
+    .gallery-grid{ grid-template-columns: 1fr; }
   }
 
-  /* Optional: dark mode tweak if your site supports it */
-  @media (prefers-color-scheme: dark){
-    .photo-item{ background:#111; box-shadow:none; }
+  .photo-item{
+    background:#fff;
+    border-radius:12px;
+    padding:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .photo-item a{ display:block; }
+
+  /* Big, uniform thumbnails */
+  .photo-thumbnail{
+    width:100%;
+    aspect-ratio: 1 / 1;     /* perfect square */
+    object-fit: cover;        /* crop nicely */
+    border-radius:8px;
+    display:block;
+  }
+
+  .photo-item p{
+    margin:8px 0 0;
+    text-align:center;
+    font-style:italic;
   }
 </style>
 
@@ -54,8 +65,8 @@ author_profile: true
   </div>
 
   <div class="photo-item">
-    <a href="/images/paints/peony.png">
-      <img src="/images/paints/peony.png" alt="Peony." class="photo-thumbnail">
+    <a href="/images/paints/Peony.png">
+      <img src="/images/paints/Peony.png" alt="Peony." class="photo-thumbnail">
     </a>
     <p><i>Peony</i></p>
   </div>
