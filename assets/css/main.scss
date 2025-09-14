@@ -91,31 +91,35 @@
   margin: 0;
 }
 
-.life-locks {
+/* Three boxes section */
+.life-boxes {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 2rem;
   justify-content: center;
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+  background: #fff; /* light gray background to separate from hero */
 }
 
-.life-locks .lock {
-  font-size: 1.1rem;
+.life-boxes .box {
+  flex: 1 1 240px; /* responsive sizing */
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  font-size: 1.3rem;
   font-weight: 600;
+  color: #fff;
   text-decoration: none;
-  padding: 0.6rem 1.4rem;
-  border-radius: 8px;
-  color: #fff;             /* all text white for readability */
-  transition: all 0.25s ease;
+  transition: transform 0.2s ease, background 0.3s ease;
 }
 
 /* Individual colors */
-.life-locks .lock:nth-child(1) { background: #ff8a4298; }  /* Painting = orange */
-.life-locks .lock:nth-child(2) { background: #4caf4f7c; }  /* Travel = green */
-.life-locks .lock:nth-child(3) { background: #3f51b595; }  /* Anything = blue */
+.life-boxes .paints { background: #ff8a42aa; }   /* orange */
+.life-boxes .travel { background: #4caf4f78; }   /* green */
+.life-boxes .random { background: #3f51b5a0; }   /* blue */
 
-/* Hover states: darker shade */
-.life-locks .lock:nth-child(1):hover { background: #e6762f; }
-.life-locks .lock:nth-child(2):hover { background: #3c8c40; }
-.life-locks .lock:nth-child(3):hover { background: #2c3e9f; }
-
+/* Hover effect */
+.life-boxes .box:hover {
+  transform: translateY(-6px);
+  filter: brightness(0.9);
+}
