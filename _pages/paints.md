@@ -9,43 +9,56 @@ author_profile: true
 <style>
   .gallery-grid{
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr)); /* 4 per row */
+    grid-template-columns: repeat(4, 1fr); /* 4 per row */
     gap: 20px;
-    align-items: start;
   }
 
-  /* Responsive fallbacks */
   @media (max-width: 1200px){
-    .gallery-grid{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .gallery-grid{ grid-template-columns: repeat(3, 1fr); }
   }
   @media (max-width: 900px){
-    .gallery-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 560px){
     .gallery-grid{ grid-template-columns: 1fr; }
   }
 
   .photo-item{
-    background:#fff;
-    border-radius:12px;
-    padding:12px;
-    box-shadow:0 2px 8px rgba(0,0,0,.06);
+    position: relative;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    overflow: hidden;
+    text-align: center;
   }
-  .photo-item a{ display:block; }
 
-  /* Big, uniform thumbnails */
+  /* Square frame for gallery */
+  .photo-frame{
+    width: 100%;
+    aspect-ratio: 1 / 1;  /* force square container */
+    overflow: hidden;
+    border-radius: 8px;
+    position: relative;
+  }
+
   .photo-thumbnail{
-    width:100%;
-    aspect-ratio: 1 / 1;     /* perfect square */
-    object-fit: cover;        /* crop nicely */
-    border-radius:8px;
-    display:block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* crop to square */
+    transition: transform 0.3s ease;
+    border-radius: 8px;
+  }
+
+  /* On hover, show original proportions */
+  .photo-item:hover .photo-thumbnail{
+    object-fit: contain;   /* switch from cover → contain */
+    background: #000;      /* optional: black backdrop */
+    transform: scale(1.1); /* slight zoom for effect */
   }
 
   .photo-item p{
-    margin:8px 0 0;
-    text-align:center;
-    font-style:italic;
+    margin: 8px 0;
+    font-style: italic;
   }
 </style>
 
