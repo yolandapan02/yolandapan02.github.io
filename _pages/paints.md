@@ -1,10 +1,11 @@
 ---
 layout: gallery
 permalink: /paints/
-title: "🎨 Painting & Sketches"
+title: "🎨 Paintings"
 author_profile: true
+hide_title: true
 ---
-# 🎨 Painting & Sketches
+# 🎨 Paintings & Sketches
 <style>
   /* Scope so theme can't fight it */
   .y-gallery .gallery-grid{
