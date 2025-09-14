@@ -90,3 +90,32 @@
   text-shadow: 0 6px 20px rgba(0, 0, 0, 0.952); /* makes it readable on the collage */
   margin: 0;
 }
+
+.life-locks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.life-locks .lock {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  color: #fff;             /* all text white for readability */
+  transition: all 0.25s ease;
+}
+
+/* Individual colors */
+.life-locks .lock:nth-child(1) { background: #ff8a4298; }  /* Painting = orange */
+.life-locks .lock:nth-child(2) { background: #4caf4f7c; }  /* Travel = green */
+.life-locks .lock:nth-child(3) { background: #3f51b595; }  /* Anything = blue */
+
+/* Hover states: darker shade */
+.life-locks .lock:nth-child(1):hover { background: #e6762f; }
+.life-locks .lock:nth-child(2):hover { background: #3c8c40; }
+.life-locks .lock:nth-child(3):hover { background: #2c3e9f; }
+
