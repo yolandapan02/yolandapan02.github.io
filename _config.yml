@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 
-remote_theme: mmistakes/academicpages
+remote_theme: academicpages/academicpages
 plugins:
   - jekyll-include-cache
   - jekyll-paginate
