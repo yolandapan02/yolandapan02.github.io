@@ -10,4 +10,4 @@ redirect_from:
   - "/life.html"
 ---
 
-<div class="life-hero" role="img" aria-label="Yolanda collage"></div>
+<div style="width:100vw;height:100vh;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:url('/images/clipart.png') center/cover no-repeat;background-color:#fff;"></div>

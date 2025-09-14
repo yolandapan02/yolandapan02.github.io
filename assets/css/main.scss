@@ -63,19 +63,17 @@
 .page.life-full .page__meta,
 .page.life-full .page__lead { display: none !important; }
 
-/* 2) 关键：让 hero 块可见且铺满视口
-   —— 这里用“全局 .life-hero”选择器，避免父级类名不匹配导致样式失效 */
+/* Fullscreen hero for Life page */
 .life-hero {
-  width: 100vw;
-  height: 100vh;                      /* 全屏高 */
-  display: block;
-  margin-left: calc(50% - 50vw);      /* full-bleed 到左右边缘 */
-  margin-right: calc(50% - 50vw);
+  width: 100vw !important;
+  height: 100vh !important;
+  display: block !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
 
-  /* 若你的站点有 baseurl，用 Liquid 生成正确路径更稳 */
-  background-image: url('{{ "/images/clipart.png" | relative_url }}');
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;             /* 想保整图就改为 contain */
-  background-color: #fff;             /* 用作留白背景（contain 时有用） */
+  background-image: url('/images/clipart.png') !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;  /* or 'contain' */
+  background-color: #fff !important;
 }
