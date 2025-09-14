@@ -46,9 +46,7 @@
    Fullscreen Life page overrides
    ================================ */
 
-/* === Life page full-screen hero (robust) === */
-
-/* 1) 去掉主题容器的宽度/内边距限制（只作用于 life 页） */
+/* Remove container limits so hero can bleed edge-to-edge */
 .page.life-full .page__inner-wrap,
 .page.life-full .page__content,
 .page.life-full .layout--single,
@@ -63,17 +61,36 @@
 .page.life-full .page__meta,
 .page.life-full .page__lead { display: none !important; }
 
-/* Fullscreen hero for Life page */
+/* Fullscreen hero (baby-blue behind the collage) */
 .life-hero {
-  width: 100vw !important;
-  height: 100vh !important;
-  display: block !important;
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: calc(50% - 50vw) !important;
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  background-image: url('/images/clipart-notext.png'); /* path ok per your link */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;   /* use 'cover' if you prefer full fill + cropping */
+  background-color: #e6f2ff;  /* baby blue around transparent edges */
+}
 
-  background-image: url('/images/clipart.png') !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  background-size: cover !important;  /* or 'contain' */
-  background-color: #fff !important;
+/* Centered heading; no dark overlay block */
+.life-hero__overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 2rem;
+  background: none;           /* keep the collage bright */
+}
+
+.life-hero__overlay h1 {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 72px);
+  font-weight: 800;
+  color: #1a2a44;             /* deep navy for contrast on baby blue */
+  text-shadow: 0 3px 14px rgba(0,0,0,0.18); /* subtle lift over busy spots */
 }

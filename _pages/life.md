@@ -9,5 +9,10 @@ header: false      # removes header blocks
 redirect_from:
   - "/life.html"
 ---
+<div class="life-hero">
+  <div class="life-hero__overlay">
+    <h1>Welcome to Snapshots of Yolanda’s Life</h1>
+  </div>
+</div>
 
-<div style="width:100vw;height:100vh;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:url('/images/clipart.png') center/cover no-repeat;background-color:#fff;"></div>
+<div style="width:100vw;height:100vh;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:url('/images/clipart-notext.png') center/cover no-repeat;background-color:#fff;"></div>
