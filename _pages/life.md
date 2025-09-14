@@ -20,7 +20,7 @@ redirect_from:
 
 <!-- Full-width 3-box section -->
 <div class="life-bands">
-  <a href="/life/paints"  class="band paints">🎨 Painting & Sketches</a>
-  <a href="/life/travel"  class="band travel">✈️ Travel & Places</a>
-  <a href="/life/random"  class="band random">✨ Can Be Anything</a>
+  <a href="/paints"  class="band paints">🎨 Painting & Sketches</a>
+  <a href="/travel"  class="band travel">✈️ Travel & Places</a>
+  <a href="/random"  class="band random">✨ Can Be Anything</a>
 </div>

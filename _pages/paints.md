@@ -1,6 +1,6 @@
 ---
 layout: gallery
-permalink: /life/paints/
+permalink: /paints/
 title: "Pantings"
 author_profile: true
 ---
