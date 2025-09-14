@@ -46,7 +46,9 @@
    Fullscreen Life page overrides
    ================================ */
 
-/* Remove theme padding/width so the hero can span the viewport */
+/* === Life page full-screen hero (robust) === */
+
+/* 1) 去掉主题容器的宽度/内边距限制（只作用于 life 页） */
 .page.life-full .page__inner-wrap,
 .page.life-full .page__content,
 .page.life-full .layout--single,
@@ -56,35 +58,24 @@
   padding: 0 !important;
   margin: 0 !important;
 }
-
-/* Remove default margins on content children */
-.page.life-full .page__content > * {
-  margin: 0 !important;
-}
-
-/* Hide page title/meta for a clean, poster-like look */
+.page.life-full .page__content > * { margin: 0 !important; }
 .page.life-full .page__title,
 .page.life-full .page__meta,
-.page.life-full .page__lead {
-  display: none !important;
-}
+.page.life-full .page__lead { display: none !important; }
 
-/* The full-screen hero background */
-.page.life-full .life-hero {
+/* 2) 关键：让 hero 块可见且铺满视口
+   —— 这里用“全局 .life-hero”选择器，避免父级类名不匹配导致样式失效 */
+.life-hero {
   width: 100vw;
-  height: 100vh;                        /* first screen = full viewport */
-  margin-left: calc(50% - 50vw);        /* bleed to edges */
+  height: 100vh;                      /* 全屏高 */
+  display: block;
+  margin-left: calc(50% - 50vw);      /* full-bleed 到左右边缘 */
   margin-right: calc(50% - 50vw);
 
-  background-image: url('/images/clipart.png');  /* <-- update if your image lives elsewhere */
+  /* 若你的站点有 baseurl，用 Liquid 生成正确路径更稳 */
+  background-image: url('{{ "/images/clipart.png" | relative_url }}');
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;               /* fill screen (may crop). Use 'contain' to avoid cropping */
-}
-
-/* Tweak height for small screens if your top nav is taller */
-@media (max-width: 768px) {
-  .page.life-full .life-hero {
-    height: 100vh;
-  }
+  background-size: cover;             /* 想保整图就改为 contain */
+  background-color: #fff;             /* 用作留白背景（contain 时有用） */
 }
