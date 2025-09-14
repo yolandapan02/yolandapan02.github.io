@@ -98,30 +98,31 @@
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
 
-  display: grid;
-  grid-template-columns: repeat(3, 1fr); /* one row on desktop */
-  gap: 16px;                              /* card spacing (set to 0 for stripes) */
-  padding: 20px 16px 56px;                /* top/side/bottom spacing */
-  background: #fff;                       /* section bg */
+  display: flex;
+  justify-content: center;   /* center the row */
+  gap: 48px;                 /* bigger space between boxes */
+  padding: 40px 0 80px;      /* spacing above and below */
+  background: #fff;
 }
 
 .band {
+  flex: 0 1 280px;           /* each box ~280px wide, shrink if small screen */
+  min-height: 20vh;          /* a bit shorter than before */
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: clamp(16px, 2vw, 22px);
+  color: #fff;
+
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
 
-  min-height: 26vh;                       /* equal tall cards */
-  border-radius: 16px;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: clamp(18px, 2.2vw, 28px);
-  color: #fff;
-
   box-shadow: 0 10px 30px rgba(0,0,0,.12);
-  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
-  outline: none;
+  transition: transform .18s ease, box-shadow .18s ease;
 }
+
 .band:hover {
   transform: translateY(-6px) scale(1.01);
   filter: brightness(.96);
@@ -137,17 +138,11 @@
 .band.travel  { background: #4caf4f83; } /* green  */
 .band.random  { background: #3f51b57b; } /* blue   */
 
-/* Responsive: wrap to 2 cols, then 1 col */
+/* Responsive: stack on smaller screens */
 @media (max-width: 900px) {
-  .life-bands { grid-template-columns: repeat(2, 1fr); }
+  .life-bands { flex-wrap: wrap; gap: 24px; }
+  .band { flex: 1 1 260px; }
 }
 @media (max-width: 600px) {
-  .life-bands { grid-template-columns: 1fr; }
-  .band { min-height: 22vh; }
-}
-
-/* Respect reduced-motion users */
-@media (prefers-reduced-motion: reduce) {
-  .band { transition: none; }
-  .band:hover { transform: none; }
+  .band { min-height: 18vh; }
 }
