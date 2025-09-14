@@ -7,6 +7,17 @@
 # server process.
 
 # Basic Site Settings
+
+remote_theme: mmistakes/academicpages
+plugins:
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+  - jemoji
+
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
 title                    : "Yolanda Pan"
