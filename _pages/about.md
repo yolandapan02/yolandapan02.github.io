@@ -16,7 +16,7 @@ News
 ---
 - **Sept 2025** 🎓: Started teaching assistantship for *COGS 20001: Mind, Brain & Meaning*  
 - **Sept 2025** 📑: First workshop paper accepted to the AI4CSS Workshop at *ICDMW 2025 (IEEE)* (on LLM-based memory scoring).
-- **Mar 2025** 🧠: Began research assistantship with [Yuan Chang Leong] (https://mcnlab.uchicago.edu) at the Computational Affective and Social Neuroscience Laboratory 
+- **Mar 2025** 🧠: Began research assistantship with [Yuan Chang Leong](https://mcnlab.uchicago.edu) at the Computational Affective and Social Neuroscience Laboratory 
 - **May 2024** 🎉: Graduated magna cum laude from Tulane University with dual degrees in Psychology and Finance  
 - **Jan 2024** 🤖: Began research assistantship with [Eugina Leung](https://freeman.tulane.edu/faculty-research/marketing/eugina-leung) on human–AI collaboration in workplace conflict resolution  
 - **May 2023** 📊: Began research and teaching assistantship with [Yumei He](https://freeman.tulane.edu/faculty-research/management-science/yumei-he): served as teaching assistant for Business Analytics and conducted research on GenAI adoption and labor-market efficiency modeling  
