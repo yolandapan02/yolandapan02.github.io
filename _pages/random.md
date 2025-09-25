@@ -1,5 +1,5 @@
 ---
-permalink: /random/
+permalink: /life/random/
 title: "✨ Random"
 author_profile: true
 ---
