@@ -1,8 +1,8 @@
 ---
-layout: single
+layout: archive
 permalink: /paints/
 title: "🎨 Paintings"
-author_profile: true
+author_profile: false
 ---
 
 # 🎨 Paintings & Sketches
