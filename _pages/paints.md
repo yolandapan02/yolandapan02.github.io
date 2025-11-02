@@ -1,11 +1,9 @@
 ---
-layout: gallery
+layout: default
 permalink: /paints/
 title: "🎨 Paintings"
-author_profile: true
+author_profile: false
 ---
-
-<!-- # 🎨 Paintings & Sketches -->
 <style>
   /* Scope so theme can't fight it */
   .y-gallery .gallery-grid{
