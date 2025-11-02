@@ -5,6 +5,15 @@ title: "🎨 Paintings"
 author_profile: true
 hide_title: true
 ---
+
+<!-- local nav -->
+<nav class="y-top-nav">
+  <a href="{{ '/' | relative_url }}" class="brand">Yolanda Pan</a>
+  <a href="{{ '/cv/' | relative_url }}">CV</a>
+  <a href="{{ '/paints/' | relative_url }}" class="active">Artwork</a>
+</nav>
+
+
 # 🎨 Paintings & Sketches
 <style>
   /* Scope so theme can't fight it */
