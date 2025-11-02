@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: gallery
 permalink: /paints/
 title: "🎨 Paintings"
 author_profile: false
