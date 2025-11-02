@@ -2,11 +2,11 @@
 layout: gallery
 permalink: /paints/
 title: "🎨 Paintings"
-author_profile: false
+author_profile: true
 ---
 
 <!-- # 🎨 Paintings & Sketches -->
-<!-- <style>
+<style>
   /* Scope so theme can't fight it */
   .y-gallery .gallery-grid{
     display: grid !important;
@@ -56,7 +56,7 @@ author_profile: false
     font-style:italic;
     font-size:.95em;
   }
-</style> -->
+</style>
 
 {% include base_path %}
 
