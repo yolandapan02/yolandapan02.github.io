@@ -4,7 +4,6 @@ permalink: /paints/
 title: "🎨 Paintings"
 author_profile: true
 ---
-{% include base_path %}
 
 # 🎨 Paintings & Sketches
 <style>
@@ -90,6 +89,8 @@ author_profile: true
     font-size:.95em;
   }
 </style>
+
+{% include base_path %}
 
 <section class="y-gallery">
   <div class="gallery-grid">
