@@ -5,6 +5,7 @@ title: "🎨 Paintings"
 author_profile: true
 ---
 {% include base_path %}
+{% include masthead.html %}
 
 # 🎨 Paintings & Sketches
 <style>
