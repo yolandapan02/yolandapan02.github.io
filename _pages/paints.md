@@ -5,10 +5,41 @@ title: "🎨 Paintings"
 author_profile: true
 ---
 {% include base_path %}
-{% include masthead.html %}
 
 # 🎨 Paintings & Sketches
 <style>
+    /* navigation panel */
+  .y-top-nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 1.25rem;
+    background: #fff;
+  }
+  .y-top-nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 400;
+  }
+  .y-top-nav .brand {
+    font-weight: 700;
+  }
+  .y-top-nav a.active {
+    position: relative;
+    font-weight: 500;
+  }
+  .y-top-nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.6rem;
+    width: 100%;
+    height: 3px;
+    background: #ddd;
+  }
+
   /* Scope so theme can't fight it */
   .y-gallery .gallery-grid{
     display: grid !important;
