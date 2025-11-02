@@ -1,6 +1,6 @@
 ---
 layout: gallery
-permalink: /life/paints/
+permalink: paints/
 title: "🎨 Paintings"
 author_profile: true
 hide_title: true
