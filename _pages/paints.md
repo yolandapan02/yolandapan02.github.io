@@ -5,7 +5,7 @@ title: "🎨 Paintings"
 author_profile: false
 ---
 
-# 🎨 Paintings & Sketches
+<!-- # 🎨 Paintings & Sketches -->
 <style>
     /* navigation panel */
   .y-top-nav {
