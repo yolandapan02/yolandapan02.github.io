@@ -4,6 +4,7 @@ permalink: /paints/
 title: "🎨 Paintings"
 author_profile: true
 ---
+{% include base_path %}
 
 # 🎨 Paintings & Sketches
 <style>
