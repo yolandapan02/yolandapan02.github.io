@@ -2,7 +2,7 @@
 layout: archive
 permalink: /research/
 title: "My Research"
-author_profile: false
+author_profile: true
 ---
 
 I am generally interested in how social interactions, whether in person or mediated by technology, engage emotion, perception, and memory to shape impressions, decisions, and the connections that sustain relationships. My work combines experimental and computational methods to investigate these dynamics across diverse social contexts.
