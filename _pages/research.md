@@ -144,7 +144,7 @@ I am generally interested in how social interactions, whether in person or media
       </td>
       <td>
         <p>
-          <strong>AI Narratives and Cultural Perception (2025):</strong> Analyzed 640K Reddit posts discussing ChatGPT and DeepSeek using 
+          <strong>AI Narratives and Cultural Perception:</strong> Analyzed 640K Reddit posts discussing ChatGPT and DeepSeek using 
           emotion labeling (RoBERTa), topic modeling (BERTopic), and clustering to reveal cross-cultural narratives of AI innovation.
         </p>
       </td>
