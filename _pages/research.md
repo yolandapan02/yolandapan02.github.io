@@ -88,8 +88,7 @@ I am generally interested in how social interactions, whether in person or media
 <div class="research-card">
 <div class="research-poster">
   <a href="/files/icdm-poster.pdf">
-    <!-- when you export a real thumbnail, replace the div below with an <img> -->
-    <div class="poster-placeholder">📄 Poster (click to open)</div>
+    <img src="/files/icdm25-poster.png" alt="ICDM poster preview">
   </a>
 </div>
 
