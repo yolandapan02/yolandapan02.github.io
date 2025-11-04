@@ -93,16 +93,15 @@ I am generally interested in how social interactions, whether in person or media
 </div>
 
 <div class="research-content">
-  <h2><strong>LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information</strong></h2>
+  <h2><strong>LLM-Based Scoring of Narrative Memory Reveals Emotion’s Selective Effects</strong></h2>
 
   <p class="meta">
-    <strong>Pan, X.</strong>, Park, J., &amp; Leong, Y. C. (Accepted). In
-    <i>Proceedings of the IEEE International Conference on Data Mining Workshops (ICDMW).</i>
+    <strong>Pan, X.</strong>, Park, J., &amp; Leong, Y. C. (Accepted). LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information. In <i>Proceedings of the IEEE International Conference on Data Mining Workshops (ICDMW).</i>
   </p>
 
   <p>
     This project introduces an LLM-based, scalable framework to score <em>central</em> vs. <em>peripheral</em> recall
-    from naturalistic narrative datasets (Sherlock, Paranoia, Filmfest). We show that higher emotional arousal
+    from naturalistic narrative datasets (Sherlock and Filmfest). We show that higher emotional arousal
     selectively improves memory for central information while reducing recall of peripheral details.
   </p>
 
@@ -113,6 +112,55 @@ I am generally interested in how social interactions, whether in person or media
     <a href="https://github.com/xpan4869/llm-memory-scoring">💻 Code</a>
   </div>
 </div>
+</div>
+
+<div class="research-card">
+  <div class="research-poster">
+    <img src="/images/data-processing-thumbnail.png" alt="Data pipeline overview">
+  </div>
+
+  <div class="research-content">
+    <h2><strong>Working with Data Across Modalities</strong></h2>
+    <p class="meta">Physiological, textual, and behavioral data pipelines</p>
+    <p>
+      My research experience spans multiple forms of human data — from eye-tracking signals and narrative recall to 
+      large-scale social media text. Across these projects, I’ve built pipelines that combine psychological insight 
+      with computational methods to study emotion, cognition, and communication.
+    </p>
+    <div class="project-list">
+      <div class="project-item">
+        <p>
+          <strong>Pupil Data Processing:</strong> Preprocessed timestamped eye-tracking data with blink-aware 
+          interpolation and filtering to examine how arousal dynamics predict memory fidelity.
+        </p>
+        <div class="research-buttons left">
+          <a href="https://github.com/xpan4869/storyfest-pupil-memory">💻 Code</a>
+        </div>
+      </div>
+      <div class="project-item">
+        <p>
+          <strong>AI Narratives and Cultural Perception (2025):</strong> Analyzed 640K Reddit posts discussing ChatGPT and DeepSeek using 
+          emotion labeling (RoBERTa), topic modeling (BERTopic), and clustering to reveal cross-cultural narratives of AI innovation.
+        </p>
+        <div class="research-buttons left">
+          <a href="https://github.com/xpan4869/western_views_on_LLM_models">💻 Code</a>
+        </div>
+      </div>
+      <div class="project-item">
+        <p>
+          <strong>Public Sentiment and the United Healthcare CEO Shooting:</strong> Applied machine learning models 
+          (TF-IDF + logistic regression) to 20K Reddit posts, finding increased negative sentiment toward health insurance after the incident.
+        </p>
+        <div class="research-buttons left">
+          <a href="https://github.com/xpan4869/UHC_public_opinion_sentiment_analysis">💻 Code</a>
+        </div>
+      </div>
+    </div>
+    <p>
+      Collectively, these projects reflect my interest in combining computational modeling with psychological theory 
+      to understand how emotion and cognition manifest in both physcial and social environments.
+    </p>
+  </div>
 </div>
 
 </div>
