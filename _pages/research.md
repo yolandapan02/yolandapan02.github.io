@@ -95,14 +95,14 @@ I am generally interested in how social interactions, whether in person or media
 <div class="research-content">
   <h2><strong>LLM-Based Scoring of Narrative Memory Reveals Emotion’s Selective Effects</strong></h2>
 
-  <p class="meta">
-    <strong>Pan, X.</strong>, Park, J., &amp; Leong, Y. C. (Accepted). LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information. In <i>Proceedings of the IEEE International Conference on Data Mining Workshops (ICDMW).</i>
+  <p>
+    This project introduces an LLM-based, scalable framework to score <em>central</em> and <em>peripheral</em> recall
+    from two public naturalistic narrative datasets (Sherlock and Filmfest). We show that higher emotional arousal
+    selectively improves memory for central information while reducing recall of peripheral details.
   </p>
 
-  <p>
-    This project introduces an LLM-based, scalable framework to score <em>central</em> vs. <em>peripheral</em> recall
-    from naturalistic narrative datasets (Sherlock and Filmfest). We show that higher emotional arousal
-    selectively improves memory for central information while reducing recall of peripheral details.
+  <p class="meta">
+    <strong>Pan, X.</strong>, Park, J., &amp; Leong, Y. C. (accepted). LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information. In <i>Proceedings of the IEEE International Conference on Data Mining Workshops (ICDMW).</i>
   </p>
 
   <div class="research-buttons">
@@ -121,7 +121,7 @@ I am generally interested in how social interactions, whether in person or media
 
   <div class="research-content">
     <h2><strong>Working with Data Across Modalities</strong></h2>
-    <p class="meta">Physiological, textual, and behavioral data processing</p>
+    <p class="meta">Physiological and textual data processing</p>
   <table style="width:100%; border-spacing:12px 10px;">
     <tr>
       <td style="width:80px; vertical-align:middle;">
