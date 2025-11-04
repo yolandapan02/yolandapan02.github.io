@@ -116,7 +116,7 @@ I am generally interested in how social interactions, whether in person or media
 
 <div class="research-card">
   <div class="research-poster">
-    <img src="/images/data-processing-thumbnail.png" alt="Data pipeline overview">
+    <img src="/images/data-processing-thumb.png" alt="Data pipeline overview">
   </div>
 
   <div class="research-content">
@@ -124,7 +124,7 @@ I am generally interested in how social interactions, whether in person or media
     <p class="meta">Physiological, textual, and behavioral data processing</p>
   <table style="width:100%; border-spacing:12px 10px;">
     <tr>
-      <td style="width:80px; vertical-align:top;">
+      <td style="width:80px; vertical-align:middle;">
       <div class="research-buttons">
         <a href="https://github.com/xpan4869/storyfest-pupil-memory">💻 Code</a>
       </div>
@@ -137,7 +137,7 @@ I am generally interested in how social interactions, whether in person or media
       </td>
     </tr>
     <tr>
-      <td style="vertical-align:top;">
+      <td style="vertical-align:middle;">
       <div class="research-buttons">
         <a href="https://github.com/xpan4869/western_views_on_LLM_models">💻 Code</a>
       </div>
@@ -150,7 +150,7 @@ I am generally interested in how social interactions, whether in person or media
       </td>
     </tr>
     <tr>
-      <td style="vertical-align:top;">
+      <td style="vertical-align:middle;">
         <div class="research-buttons">
         <a href="https://github.com/xpan4869/UHC_public_opinion_sentiment_analysis">💻 Code</a>
         </div>
