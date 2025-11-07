@@ -87,7 +87,7 @@ I am generally interested in how social interactions, whether in person or media
 
 <div class="research-card">
 <div class="research-poster">
-  <a href="/files/pan_icdm-poster.pdf">
+  <a href="/files/Pan_icdm-poster.pdf">
     <img src="/images/pan_icdm25-poster_thumb.png" alt="ICDM poster preview">
   </a>
 </div>
