@@ -87,13 +87,13 @@ I am generally interested in how social interactions, whether in person or media
 
 <div class="research-card">
 <div class="research-poster">
-  <a href="/files/icdm-poster.pdf">
-    <img src="/files/icdm25-poster.png" alt="ICDM poster preview">
+  <a href="/files/pan_icdm-poster.pdf">
+    <img src="/files/pan_icdm25-poster_thumb.png" alt="ICDM poster preview">
   </a>
 </div>
 
 <div class="research-content">
-  <h2><strong>LLM-Based Scoring of Narrative Memory Reveals Emotion’s Selective Effects</strong></h2>
+  <h2><strong>LLM-Based Scoring of Narrative Memory Reveals Affect's Selective Effects</strong></h2>
 
   <p>
     This project introduces an LLM-based, scalable framework to score <em>central</em> and <em>peripheral</em> recall
@@ -106,7 +106,7 @@ I am generally interested in how social interactions, whether in person or media
   </p>
 
   <div class="research-buttons">
-    <a href="/files/icdm-poster.pdf">📜 Poster (PDF)</a>
+    <a href="/files/pan_icdm-poster.pdf">📜 Poster (PDF)</a>
     <a href="/files/icdm-llmMemoryScoring.pdf">🧾 Manuscript</a>
     <a href="/files/icdm25-talk.pdf">🎞️ Presentation</a>
     <a href="https://github.com/xpan4869/llm-memory-scoring">💻 Code</a>
