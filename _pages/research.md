@@ -87,7 +87,7 @@ I am generally interested in how social interactions, whether in person or media
 
 <div class="research-card">
 <div class="research-poster">
-  <a href="/files/Pan_icdm25-poster.pdf">
+  <a href="/files/pan_icdm25-poster.pdf">
     <img src="/images/pan_icdm25-poster_thumb.png" alt="ICDM poster preview">
   </a>
 </div>
@@ -106,9 +106,9 @@ I am generally interested in how social interactions, whether in person or media
   </p>
 
   <div class="research-buttons">
-    <a href="/files/Pan_icdm25-poster.pdf">📜 Poster (PDF)</a>
+    <a href="/files/pan_icdm25-poster.pdf">📜 Poster (PDF)</a>
     <a href="/files/icdm-llmMemoryScoring.pdf">🧾 Manuscript</a>
-    <a href="/files/icdm25-talk.pdf">🎞️ Presentation</a>
+    <a href="/files/pan_icdm25-talk.pdf">🎞️ Presentation</a>
     <a href="https://github.com/xpan4869/llm-memory-scoring">💻 Code</a>
   </div>
 </div>
