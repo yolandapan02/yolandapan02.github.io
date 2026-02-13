@@ -12,7 +12,7 @@ Hello! I’m Yolanda, a second-year master’s student in Computational Social S
 I am interested in how social interactions, whether in person or mediated by technology, engage emotion, perception, and memory to shape impressions, decisions, and the connections that sustain relationships. My work combines experimental and computational methods to investigate these dynamics across diverse social contexts.
 
 
-News
+Trajectory
 ---
 - **Nov 2025** 🗣️: Presented LLM-based memory scoring paper at AI4CSS Workshop at DC.
 - **Sept 2025** 🎓: Started teaching assistantship for *COGS 20001: Mind, Brain & Meaning*  
