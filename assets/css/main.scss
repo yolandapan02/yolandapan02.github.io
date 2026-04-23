@@ -106,10 +106,11 @@
   box-sizing: border-box;
 }
 
-/* ===== Travel (layout: default): full-screen section like /life/ ===== */
+/* ===== Travel (layout: default): big map section ===== */
 .travel-screen {
   width: 100vw;
-  height: 100vh;
+  /* shorter than full-screen by default */
+  height: min(75vh, 720px);
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
   padding: 0 1rem;
@@ -120,6 +121,12 @@
 
 .travel-screen #travel-map-root {
   flex: 1;
+}
+
+@media (max-width: 768px) {
+  .travel-screen {
+    height: min(70vh, 620px);
+  }
 }
 
 /* ===== Ramble standalone full-screen section (layout: default) ===== */
