@@ -95,27 +95,35 @@
   box-sizing: border-box;
 }
 
-/* ===== Ramble: full viewport width (same breakout as travel) ===== */
-.page.ramble-full {
-  width: 100vw !important;
-  max-width: 100vw !important;
-  float: none !important;
-  margin-left: calc(50% - 50vw) !important;
-  margin-right: calc(50% - 50vw) !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-}
-
-.page.ramble-full .page__inner-wrap,
-.page.ramble-full .page__content {
-  max-width: 100% !important;
-  width: 100% !important;
-}
-
-.page.ramble-full .page__inner-wrap {
-  padding-left: 1rem;
-  padding-right: 1rem;
+/* ===== Ramble standalone full-screen section (layout: default) ===== */
+.ramble-screen {
+  width: 100vw;
+  min-height: calc(100vh - 4rem);
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 1.25rem;
   box-sizing: border-box;
+  background: linear-gradient(135deg, rgba(64, 45, 207, 0.12), rgba(67, 117, 209, 0.10));
+}
+
+.ramble-screen__inner {
+  width: 100%;
+  max-width: 900px;
+}
+
+.ramble-screen__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.05;
+}
+
+.ramble-screen__lead {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
 }
 
 /* Fullscreen hero for Life page */

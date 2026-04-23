@@ -7,12 +7,22 @@
 
 .travel-map {
   width: 100%;
-  height: min(90vh, 800);
+  /* Near full-screen height (leave room for title + legend). */
+  height: calc(100vh - 10rem);
+  max-height: 900px;
   min-height: 420px;
   border-radius: 6px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.08);
   background: #e8eef5;
+}
+
+@media (max-width: 768px) {
+  .travel-map {
+    height: calc(100vh - 8rem);
+    max-height: none;
+    min-height: 420px;
+  }
 }
 
 /* Leaflet fills the box (avoids “map only on one side” when parent width settles late) */
