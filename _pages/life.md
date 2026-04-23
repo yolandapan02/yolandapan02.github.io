@@ -22,5 +22,5 @@ redirect_from:
 <div class="life-bands">
   <a href="/paints/" class="band paints">🎨 Painting & Sketches</a>
   <a href="/life/travel"  class="band travel">✈️ Travel & Places</a>
-  <a href="/life/random"  class="band random">✨ Can Be Anything</a>
+  <a href="/life/ramble"  class="band ramble">✨ Can Be Anything</a>
 </div>
