@@ -158,13 +158,7 @@
       sub.textContent = city.country_name || city.country_iso || "";
       panel.appendChild(sub);
     }
-    var hadTrips = appendTripsAndJournals(panel, city);
-    if (!hadTrips) {
-      var p = document.createElement("p");
-      p.textContent =
-        "Add trips (and optional journals) for this city in _data/travel_cities.yml.";
-      panel.appendChild(p);
-    }
+    appendTripsAndJournals(panel, city);
   }
 
   function renderCountryPanel(panel, countryName, iso, record, citiesHere) {
@@ -173,19 +167,9 @@
     h2.textContent = countryName || iso || "Country";
     panel.appendChild(h2);
 
-    var hadCountryTrips = appendTripsAndJournals(panel, record);
+    appendTripsAndJournals(panel, record);
 
     if (citiesHere && citiesHere.length) {
-      var cap = document.createElement("p");
-      cap.style.fontWeight = "600";
-      cap.style.marginTop = hadCountryTrips ? "1rem" : "0";
-      cap.textContent = "Cities on the map";
-      panel.appendChild(cap);
-      var hint = document.createElement("p");
-      hint.style.fontSize = "0.9rem";
-      hint.style.marginTop = "0.25rem";
-      hint.textContent = "Red pins — click a pin for that city’s notes.";
-      panel.appendChild(hint);
       var ul = document.createElement("ul");
       ul.className = "travel-city-list";
       citiesHere.forEach(function (c) {
@@ -194,13 +178,6 @@
         ul.appendChild(li);
       });
       panel.appendChild(ul);
-    }
-
-    if (!hadCountryTrips && (!citiesHere || !citiesHere.length)) {
-      var p = document.createElement("p");
-      p.textContent =
-        "No visit details yet. Add this country to _data/travel_visits.yml and/or add cities in _data/travel_cities.yml (with country_iso matching this country’s code).";
-      panel.appendChild(p);
     }
   }
 
@@ -236,6 +213,7 @@
 
     function openDetailPopup() {
       popup.removeAttribute("hidden");
+      popup.removeAttribute("aria-hidden");
       if (closeBtn && typeof closeBtn.focus === "function") {
         closeBtn.focus();
       }
@@ -243,10 +221,23 @@
 
     function closeDetailPopup() {
       popup.setAttribute("hidden", "");
+      popup.setAttribute("aria-hidden", "true");
     }
 
-    if (backdrop) backdrop.addEventListener("click", closeDetailPopup);
-    if (closeBtn) closeBtn.addEventListener("click", closeDetailPopup);
+    if (backdrop) {
+      backdrop.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        closeDetailPopup();
+      });
+    }
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        closeDetailPopup();
+      });
+    }
     document.addEventListener("keydown", function (e) {
       if (e.key !== "Escape") return;
       if (popup.hasAttribute("hidden")) return;

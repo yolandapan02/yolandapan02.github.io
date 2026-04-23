@@ -1,4 +1,5 @@
 {% include base_path %}
+{% comment %}Country/city text: _data/travel_visits.yml, _data/travel_cities.yml — rebuild after edits.{% endcomment %}
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
 <link rel="stylesheet" href="{{ base_path }}/assets/css/travel-map.css" />
@@ -17,7 +18,7 @@
 >
   <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits and city pins"></div>
 
-  <div id="travel-map-popup" class="travel-map-popup" hidden>
+  <div id="travel-map-popup" class="travel-map-popup" hidden aria-hidden="true">
     <button type="button" class="travel-map-popup__backdrop" aria-label="Close details"></button>
     <div
       class="travel-map-popup__dialog"
