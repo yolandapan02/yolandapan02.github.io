@@ -4,8 +4,10 @@
 <link rel="stylesheet" href="{{ base_path }}/assets/css/travel-map.css" />
 
 <p class="notice--info">
-  Click a country to see visit notes and links. Visited countries are highlighted in blue; edit
-  <code>_data/travel_visits.yml</code> and rebuild the site to update what appears here.
+  <strong>Countries</strong> — click a region for country-level notes. <strong>Cities</strong> — red
+  pins use <code>_data/travel_cities.yml</code> (each entry needs <code>lat</code>, <code>lng</code>,
+  and optional <code>country_iso</code> so the country highlights). Country list:
+  <code>_data/travel_visits.yml</code>. Rebuild the site after editing data files.
 </p>
 
 <div
@@ -13,20 +15,25 @@
   class="travel-map-wrap"
   data-geojson="{{ base_path }}/assets/geo/ne_110m_admin_0_countries.geojson"
 >
-  <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits"></div>
+  <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits and city pins"></div>
   <aside id="travel-map-panel" class="travel-map-panel" aria-live="polite">
     <h2>Details</h2>
-    <p>Click a country on the map to see visit notes and journal links.</p>
+    <p>Click a country or a red city pin for notes and links.</p>
   </aside>
 </div>
 
 <div class="travel-map-legend">
-  <span><i class="swatch-visited" aria-hidden="true"></i> Logged visit</span>
+  <span><i class="swatch-visited" aria-hidden="true"></i> Country (logged)</span>
   <span><i class="swatch-other" aria-hidden="true"></i> Other</span>
+  <span><i class="swatch-city" aria-hidden="true"></i> City pin</span>
 </div>
 
 <script type="application/json" id="travel-visits-json">
-{{ site.data.travel_visits | jsonify }}
+{% if site.data.travel_visits %}{{ site.data.travel_visits | jsonify }}{% else %}[]{% endif %}
+</script>
+
+<script type="application/json" id="travel-cities-json">
+{% if site.data.travel_cities %}{{ site.data.travel_cities | jsonify }}{% else %}[]{% endif %}
 </script>
 
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>

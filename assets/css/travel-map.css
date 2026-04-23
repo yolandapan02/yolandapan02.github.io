@@ -36,6 +36,19 @@
   line-height: 1.3;
 }
 
+.travel-map-panel__meta {
+  margin: -0.25rem 0 0.75rem;
+  font-size: 0.88rem;
+  color: #666;
+}
+
+.travel-map-panel .travel-city-list {
+  margin: 0.35rem 0 0;
+  padding-left: 1.2rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
 .travel-map-panel p {
   margin: 0 0 0.75rem;
   font-size: 0.95rem;
@@ -116,4 +129,13 @@
 
 .travel-map-legend .swatch-other {
   background: #cfe2f3;
+}
+
+.travel-map-legend .swatch-city {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e63946;
+  border: 1px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
 }

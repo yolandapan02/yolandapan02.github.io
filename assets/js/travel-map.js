@@ -1,35 +1,97 @@
 (function () {
   "use strict";
 
+  var CITY_MARKER = {
+    radius: 7,
+    fillColor: "#e63946",
+    color: "#ffffff",
+    weight: 2,
+    opacity: 1,
+    fillOpacity: 0.9,
+  };
+
   function getIso(props) {
     var iso = props.ISO_A3;
     if (iso && iso !== "-99") return iso;
     return props.ADM0_A3 || "";
   }
 
-  function parseVisits() {
-    var el = document.getElementById("travel-visits-json");
+  function parseJsonScript(id) {
+    var el = document.getElementById(id);
     if (!el || !el.textContent.trim()) return [];
     try {
-      return JSON.parse(el.textContent);
+      var data = JSON.parse(el.textContent);
+      return Array.isArray(data) ? data : [];
     } catch (e) {
-      console.warn("travel-map: could not parse visits JSON", e);
+      console.warn("travel-map: could not parse " + id, e);
       return [];
     }
   }
 
   function indexVisits(list) {
     var byIso = {};
-    if (!Array.isArray(list)) return byIso;
     list.forEach(function (row) {
       if (row && row.iso_a3) byIso[row.iso_a3] = row;
     });
     return byIso;
   }
 
-  function countryStyle(feature, visitsByIso) {
+  function asNumber(v) {
+    if (typeof v === "number" && !isNaN(v)) return v;
+    if (typeof v === "string" && v.trim() !== "") {
+      var n = parseFloat(v);
+      return isNaN(n) ? null : n;
+    }
+    return null;
+  }
+
+  function normalizeCity(c) {
+    if (!c || typeof c.name !== "string") return null;
+    var lat = asNumber(c.lat);
+    var lng = asNumber(c.lng);
+    if (lat === null || lng === null) return null;
+    var copy = {};
+    Object.keys(c).forEach(function (k) {
+      copy[k] = c[k];
+    });
+    copy.lat = lat;
+    copy.lng = lng;
+    return copy;
+  }
+
+  function parseCities() {
+    return parseJsonScript("travel-cities-json")
+      .map(normalizeCity)
+      .filter(function (c) {
+        return c !== null;
+      });
+  }
+
+  function groupCitiesByIso(cities) {
+    var map = {};
+    cities.forEach(function (c) {
+      if (!c.country_iso) return;
+      if (!map[c.country_iso]) map[c.country_iso] = [];
+      map[c.country_iso].push(c);
+    });
+    return map;
+  }
+
+  /** Country is “visited” (blue fill) if listed in travel_visits or has any city pin. */
+  function buildVisitedIsoSet(visitsByIso, cities) {
+    var set = {};
+    Object.keys(visitsByIso).forEach(function (k) {
+      set[k] = true;
+    });
+    cities.forEach(function (c) {
+      if (c.country_iso) set[c.country_iso] = true;
+    });
+    return set;
+  }
+
+  function countryStyle(feature, visitedIsoSet) {
     var iso = getIso(feature.properties);
-    var visited = visitsByIso[iso];
+    var visited = visitedIsoSet[iso];
     return {
       fillColor: visited ? "#2a6f97" : "#cfe2f3",
       weight: 0.6,
@@ -39,21 +101,8 @@
     };
   }
 
-  function renderPanel(panel, name, iso, record) {
-    panel.innerHTML = "";
-
-    var h2 = document.createElement("h2");
-    h2.textContent = name || iso || "Country";
-    panel.appendChild(h2);
-
-    if (!record || !record.trips || !record.trips.length) {
-      var p = document.createElement("p");
-      p.textContent =
-        "No visit details logged yet. Add an entry with the same iso_a3 in _data/travel_visits.yml to show dates and notes here.";
-      panel.appendChild(p);
-      return;
-    }
-
+  function appendTripsAndJournals(panel, record) {
+    if (!record || !record.trips || !record.trips.length) return false;
     record.trips.forEach(function (trip) {
       var block = document.createElement("dl");
       block.className = "travel-trip";
@@ -95,6 +144,79 @@
       });
       panel.appendChild(ul);
     }
+    return true;
+  }
+
+  function renderCityPanel(panel, city) {
+    panel.innerHTML = "";
+    var h2 = document.createElement("h2");
+    h2.textContent = city.name;
+    panel.appendChild(h2);
+    if (city.country_name || city.country_iso) {
+      var sub = document.createElement("p");
+      sub.className = "travel-map-panel__meta";
+      sub.textContent = city.country_name || city.country_iso || "";
+      panel.appendChild(sub);
+    }
+    var hadTrips = appendTripsAndJournals(panel, city);
+    if (!hadTrips) {
+      var p = document.createElement("p");
+      p.textContent =
+        "Add trips (and optional journals) for this city in _data/travel_cities.yml.";
+      panel.appendChild(p);
+    }
+  }
+
+  function renderCountryPanel(panel, countryName, iso, record, citiesHere) {
+    panel.innerHTML = "";
+    var h2 = document.createElement("h2");
+    h2.textContent = countryName || iso || "Country";
+    panel.appendChild(h2);
+
+    var hadCountryTrips = appendTripsAndJournals(panel, record);
+
+    if (citiesHere && citiesHere.length) {
+      var cap = document.createElement("p");
+      cap.style.fontWeight = "600";
+      cap.style.marginTop = hadCountryTrips ? "1rem" : "0";
+      cap.textContent = "Cities on the map";
+      panel.appendChild(cap);
+      var hint = document.createElement("p");
+      hint.style.fontSize = "0.9rem";
+      hint.style.marginTop = "0.25rem";
+      hint.textContent = "Red pins — click a pin for that city’s notes.";
+      panel.appendChild(hint);
+      var ul = document.createElement("ul");
+      ul.className = "travel-city-list";
+      citiesHere.forEach(function (c) {
+        var li = document.createElement("li");
+        li.textContent = c.name;
+        ul.appendChild(li);
+      });
+      panel.appendChild(ul);
+    }
+
+    if (!hadCountryTrips && (!citiesHere || !citiesHere.length)) {
+      var p = document.createElement("p");
+      p.textContent =
+        "No visit details yet. Add this country to _data/travel_visits.yml and/or add cities in _data/travel_cities.yml (with country_iso matching this country’s code).";
+      panel.appendChild(p);
+    }
+  }
+
+  function addCityMarkers(map, cities, panel) {
+    var group = L.layerGroup();
+    cities.forEach(function (c) {
+      var m = L.circleMarker([c.lat, c.lng], CITY_MARKER);
+      m.bindTooltip(c.name, { direction: "top", offset: [0, -6] });
+      m.on("click", function (e) {
+        L.DomEvent.stopPropagation(e);
+        renderCityPanel(panel, c);
+      });
+      m.addTo(group);
+    });
+    group.addTo(map);
+    return group;
   }
 
   function init() {
@@ -110,7 +232,11 @@
     var geoUrl = root.getAttribute("data-geojson");
     if (!geoUrl) return;
 
-    var visitsByIso = indexVisits(parseVisits());
+    var visitsList = parseJsonScript("travel-visits-json");
+    var visitsByIso = indexVisits(visitsList);
+    var cities = parseCities();
+    var citiesByIso = groupCitiesByIso(cities);
+    var visitedIsoSet = buildVisitedIsoSet(visitsByIso, cities);
 
     var map = L.map(mapEl, {
       scrollWheelZoom: true,
@@ -136,7 +262,7 @@
       .then(function (geojson) {
         var layer = L.geoJSON(geojson, {
           style: function (feature) {
-            return countryStyle(feature, visitsByIso);
+            return countryStyle(feature, visitedIsoSet);
           },
           onEachFeature: function (feature, lyr) {
             lyr.on({
@@ -144,16 +270,23 @@
                 var props = feature.properties || {};
                 var iso = getIso(props);
                 var name = props.NAME || props.ADMIN || iso;
-                renderPanel(panel, name, iso, visitsByIso[iso]);
+                renderCountryPanel(panel, name, iso, visitsByIso[iso], citiesByIso[iso]);
               },
             });
           },
         }).addTo(map);
 
+        /* Markers after polygons so pins stay clickable on top of filled countries. */
+        if (cities.length) addCityMarkers(map, cities, panel);
+
         try {
-          map.fitBounds(layer.getBounds(), { padding: [12, 12], maxZoom: 5 });
+          var b = layer.getBounds();
+          cities.forEach(function (c) {
+            b.extend([c.lat, c.lng]);
+          });
+          map.fitBounds(b, { padding: [20, 20], maxZoom: cities.length === 1 ? 8 : 6 });
         } catch (e) {
-          /* ignore fit errors */
+          /* ignore */
         }
       })
       .catch(function (err) {
@@ -161,12 +294,6 @@
         panel.innerHTML =
           "<h2>Map data</h2><p>Could not load country boundaries. Check the GeoJSON path and network.</p>";
       });
-
-    map.on("click", function (e) {
-      if (e.originalEvent && e.originalEvent.target === map.getContainer()) {
-        /* only clear when clicking empty ocean is hard; skip */
-      }
-    });
   }
 
   if (document.readyState === "loading") {

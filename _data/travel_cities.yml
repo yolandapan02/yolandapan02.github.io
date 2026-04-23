@@ -1,0 +1,23 @@
+# City pins on /life/travel/ — requires lat and lng (decimal degrees).
+# country_iso: ISO 3166-1 alpha-3 (same as travel_visits / Natural Earth) so the country
+#   polygon highlights even if you only list cities for that country.
+# trips / journals: same shape as in travel_visits.yml
+
+- name: Chicago
+  lat: 41.8781
+  lng: -87.6298
+  country_iso: USA
+  trips:
+    - dates: "2022–present"
+      notes: "MACSS @ UChicago"
+  # journals:
+  #   - label: "Winter in the Loop"
+  #     url: "/posts/some-slug/"
+
+- name: Beijing
+  lat: 39.9042
+  lng: 116.4074
+  country_iso: CHN
+  trips:
+    - dates: "Grew up"
+      notes: "Home city"
