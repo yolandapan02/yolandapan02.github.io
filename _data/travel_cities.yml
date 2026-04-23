@@ -3,6 +3,10 @@
 #   polygon highlights even if you only list cities for that country.
 # trips / journals: same shape as in travel_visits.yml
 
+
+# =========================
+# UNITED STATES (USA)
+# =========================
 - name: Chicago
   lat: 41.8781
   lng: -87.6298
@@ -14,10 +18,6 @@
   #   - label: "Winter in the Loop"
   #     url: "/posts/some-slug/"
 
-- name: Toronto, ON
-  lat: 43.65107
-  lng: -79.347015
-  country_iso: CAN
 
 - name: New Orleans, LA
   lat: 29.9511
@@ -52,6 +52,11 @@
   lng: -118.2437
   country_iso: USA
 
+- name: San Francisco, CA
+  lat: 37.7749
+  lng: -122.4194
+  country_iso: USA
+
 - name: Atlanta, GA
   lat: 33.7490
   lng: -84.3880
@@ -60,11 +65,6 @@
 - name: Miami, FL
   lat: 25.7617
   lng: -80.1918
-  country_iso: USA
-
-- name: Houston, TX
-  lat: 29.7604
-  lng: -95.3698
   country_iso: USA
 
 - name: Tampa, FL
@@ -77,6 +77,11 @@
   lng: -81.3792
   country_iso: USA
 
+- name: Houston, TX
+  lat: 29.7604
+  lng: -95.3698
+  country_iso: USA
+
 - name: New York, NY
   lat: 40.7128
   lng: -74.0060
@@ -87,25 +92,55 @@
   lng: -77.0369
   country_iso: USA
 
-- name: San Francisco, CA
-  lat: 37.7749
-  lng: -122.4194
-  country_iso: USA
 
+# =========================
+# CANADA (CAN)
+# =========================
+- name: Toronto, ON
+  lat: 43.65107
+  lng: -79.347015
+  country_iso: CAN
+
+
+# =========================
+# THAILAND (THA)
+# =========================
 - name: Bangkok
   lat: 13.7563
   lng: 100.5018
   country_iso: THA
 
+
+# =========================
+# SINGAPORE (SGP)
+# =========================
 - name: Singapore
   lat: 1.3521
   lng: 103.8198
   country_iso: SGP
 
+
+# =========================
+# VIETNAM (VNM)
+# =========================
 - name: Ho Chi Minh City
   lat: 10.8230
   lng: 106.6297
   country_iso: VNM
+
+
+# =========================
+# CHINA (CHN)
+# =========================
+- name: Beijing
+  lat: 39.9042
+  lng: 116.4074
+  country_iso: CHN
+
+- name: Shanghai, SH
+  lat: 31.2304
+  lng: 121.4737
+  country_iso: CHN
 
 - name: Hangzhou, ZJ
   lat: 30.2936
@@ -122,25 +157,38 @@
   lng: 120.6994
   country_iso: CHN
 
+- name: Nanjing, JS
+  lat: 32.0617
+  lng: 118.7778
+  country_iso: CHN
+
+- name: Wuhan, Hubei
+  lat: 30.5852
+  lng: 114.3193
+  country_iso: CHN
+
+
+# =========================
+# HONG KONG (HKG)
+# =========================
+- name: Hong Kong
+  lat: 22.3193
+  lng: 114.1694
+  country_iso: HKG
+
+
+# =========================
+# JAPAN (JPN)
+# =========================
 - name: Tokyo, JP
   lat: 35.6895
   lng: 139.6917
   country_iso: JPN
 
-# - name: Kyoto, JP
-#   lat: 35.0116
-#   lng: 135.7681
-#   country_iso: JPN
-
 - name: Osaka, JP
   lat: 34.6937
   lng: 135.5023
   country_iso: JPN
-
-# - name: Nara, JP
-#   lat: 34.6852
-#   lng: 135.8049
-#   country_iso: JPN
 
 - name: Fukuoka, JP
   lat: 33.5904
@@ -152,7 +200,7 @@
   lng: 131.4543
   country_iso: JPN
 
-- name: Hokkaido, JP
+- name: Sapporo, JP
   lat: 43.0621
   lng: 141.3543
   country_iso: JPN
@@ -161,30 +209,3 @@
   lat: 40.8244
   lng: 140.7403
   country_iso: JPN
-
-
-- name: Beijing
-  lat: 39.9042
-  lng: 116.4074
-  country_iso: CHN
-
-- name: Nanjing, JI
-  lat: 32.0617
-  lng: 118.7778
-  country_iso: CHN
-
-- name: Shanghai, SH
-  lat: 31.2304
-  lng: 121.4737
-  country_iso: CHN
-
-- name: Wuhan, Hubei
-  lat: 30.5852
-  lng: 114.3193
-  country_iso: CHN
-
-
-#   country_iso: CHN
-#   trips:
-#     - dates: "Grew up"
-#       notes: "Home city"
