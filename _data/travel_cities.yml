@@ -8,16 +8,183 @@
   lng: -87.6298
   country_iso: USA
   trips:
-    - dates: "2022–present"
-      notes: "MACSS @ UChicago"
+    - dates: "2024-"
+      notes: "@ UChicago"
   # journals:
   #   - label: "Winter in the Loop"
   #     url: "/posts/some-slug/"
+
+- name: Toronto, ON
+  lat: 43.65107
+  lng: -79.347015
+  country_iso: CAN
+
+- name: New Orleans, LA
+  lat: 29.9511
+  lng: -90.0715
+  country_iso: USA
+  trips:
+    - dates: "2021-2024"
+      notes: "@ Tulane"
+
+- name: Seattle, WA
+  lat: 47.6062
+  lng: -122.3321
+  country_iso: USA
+
+- name: Denver, CO
+  lat: 39.7392
+  lng: -104.9903
+  country_iso: USA
+
+- name: Las Vegas, NV
+  lat: 36.1699
+  lng: -115.1398
+  country_iso: USA
+
+- name: Phoenix, AZ
+  lat: 33.4484
+  lng: -112.0740
+  country_iso: USA
+
+- name: Los Angeles, CA
+  lat: 34.0522
+  lng: -118.2437
+  country_iso: USA
+
+- name: Atlanta, GA
+  lat: 33.7490
+  lng: -84.3880
+  country_iso: USA
+
+- name: Miami, FL
+  lat: 25.7617
+  lng: -80.1918
+  country_iso: USA
+
+- name: Houston, TX
+  lat: 29.7604
+  lng: -95.3698
+  country_iso: USA
+
+- name: Tampa, FL
+  lat: 27.9475
+  lng: -82.4584
+  country_iso: USA
+
+- name: Orlando, FL
+  lat: 28.5383
+  lng: -81.3792
+  country_iso: USA
+
+- name: New York, NY
+  lat: 40.7128
+  lng: -74.0060
+  country_iso: USA
+
+- name: Washington, D.C.
+  lat: 38.8951
+  lng: -77.0369
+  country_iso: USA
+
+- name: San Francisco, CA
+  lat: 37.7749
+  lng: -122.4194
+  country_iso: USA
+
+- name: Bangkok
+  lat: 13.7563
+  lng: 100.5018
+  country_iso: THA
+
+- name: Singapore
+  lat: 1.3521
+  lng: 103.8198
+  country_iso: SGP
+
+- name: Ho Chi Minh City
+  lat: 10.8230
+  lng: 106.6297
+  country_iso: VNM
+
+- name: Hangzhou, ZJ
+  lat: 30.2936
+  lng: 120.1614
+  country_iso: CHN
+
+- name: Jiaxing, ZJ
+  lat: 30.7667
+  lng: 120.7333
+  country_iso: CHN
+
+- name: Wenzhou, ZJ
+  lat: 27.9942
+  lng: 120.6994
+  country_iso: CHN
+
+- name: Tokyo, JP
+  lat: 35.6895
+  lng: 139.6917
+  country_iso: JPN
+
+# - name: Kyoto, JP
+#   lat: 35.0116
+#   lng: 135.7681
+#   country_iso: JPN
+
+- name: Osaka, JP
+  lat: 34.6937
+  lng: 135.5023
+  country_iso: JPN
+
+# - name: Nara, JP
+#   lat: 34.6852
+#   lng: 135.8049
+#   country_iso: JPN
+
+- name: Fukuoka, JP
+  lat: 33.5904
+  lng: 130.3926
+  country_iso: JPN
+
+- name: Beppu, JP
+  lat: 33.2821
+  lng: 131.4543
+  country_iso: JPN
+
+- name: Hokkaido, JP
+  lat: 43.0621
+  lng: 141.3543
+  country_iso: JPN
+
+- name: Aomori, JP
+  lat: 40.8244
+  lng: 140.7403
+  country_iso: JPN
+
 
 - name: Beijing
   lat: 39.9042
   lng: 116.4074
   country_iso: CHN
-  trips:
-    - dates: "Grew up"
-      notes: "Home city"
+
+- name: Nanjing, JI
+  lat: 32.0617
+  lng: 118.7778
+  country_iso: CHN
+
+- name: Shanghai, SH
+  lat: 31.2304
+  lng: 121.4737
+  country_iso: CHN
+
+- name: Wuhan, Hubei
+  lat: 30.5852
+  lng: 114.3193
+  country_iso: CHN
+
+
+#   country_iso: CHN
+#   trips:
+#     - dates: "Grew up"
+#       notes: "Home city"

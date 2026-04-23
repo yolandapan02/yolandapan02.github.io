@@ -4,11 +4,23 @@
 # journals: optional links to posts or pages on this site (use root-relative URLs).
 
 - iso_a3: USA
-  trips:
-    - dates: "2022–present"
-      notes: "Grad school — Chicago"
+  # trips:
+  #     notes: "Grad school — Chicago"
   # journals:
   #   - label: "Chicago diary"
   #     url: "/posts/your-post-slug/"
 
 - iso_a3: CHN
+
+- iso_a3: JPN
+
+- iso_a3: THA
+
+- iso_a3: SGP
+
+- iso_a3: VNM
+
+- iso_a3: CAN
+
+
+
