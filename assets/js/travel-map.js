@@ -297,11 +297,23 @@
         if (cities.length) addCityMarkers(map, cities, panel, openDetailPopup);
 
         try {
-          var b = layer.getBounds();
-          cities.forEach(function (c) {
-            b.extend([c.lat, c.lng]);
+          var b;
+          if (cities.length) {
+            // Default view should reflect where you've actually been (pins),
+            // instead of always zooming out to the full world layer bounds.
+            b = L.latLngBounds(
+              cities.map(function (c) {
+                return [c.lat, c.lng];
+              })
+            );
+          } else {
+            b = layer.getBounds();
+          }
+
+          map.fitBounds(b, {
+            padding: [18, 18],
+            maxZoom: cities.length === 1 ? 8 : 4,
           });
-          map.fitBounds(b, { padding: [20, 20], maxZoom: cities.length === 1 ? 8 : 6 });
         } catch (e) {
           /* ignore */
         }
