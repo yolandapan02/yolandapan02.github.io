@@ -61,6 +61,47 @@
 .page.life-full .page__meta,
 .page.life-full .page__lead { display: none !important; }
 
+/* ===== Travel map: use full viewport width (theme #main + .page are normally capped / offset) ===== */
+#main:has(.page.travel-full) {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.page.travel-full {
+  max-width: 100% !important;
+  width: 100% !important;
+  float: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.page.travel-full .page__inner-wrap,
+.page.travel-full .page__content {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.page.travel-full .page__inner-wrap {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
+/* Edge-to-edge map + legend (same breakout pattern as .life-bands) */
+.page.travel-full #travel-map-root,
+.page.travel-full .travel-map-legend {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
 /* Fullscreen hero for Life page */
 .life-hero {
   position: relative;

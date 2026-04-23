@@ -314,6 +314,14 @@
         } catch (e) {
           /* ignore */
         }
+
+        function reflowMap() {
+          map.invalidateSize();
+        }
+        reflowMap();
+        setTimeout(reflowMap, 100);
+        setTimeout(reflowMap, 400);
+        window.addEventListener("resize", reflowMap);
       })
       .catch(function (err) {
         console.error(err);

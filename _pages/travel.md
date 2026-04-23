@@ -3,6 +3,6 @@ permalink: /life/travel/
 title: "🗺️ Marco Polo"
 author_profile: false
 sidebar: false
-classes: wide
+layout: single
 ---
 {% include travel-map.html %}
