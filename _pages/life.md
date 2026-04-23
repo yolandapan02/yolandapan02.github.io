@@ -21,6 +21,6 @@ redirect_from:
 <!-- Full-width 3-box section -->
 <div class="life-bands">
   <a href="/paints/" class="band paints">🎨 Painting & Sketches</a>
-  <a href="/life/travel"  class="band travel">✈️ Travel & Places</a>
-  <a href="/life/ramble"  class="band ramble">✨ Can Be Anything</a>
+  <a href="/travel/"  class="band travel">✈️ Travel & Places</a>
+  <a href="/ramble/"  class="band ramble">✨ Can Be Anything</a>
 </div>

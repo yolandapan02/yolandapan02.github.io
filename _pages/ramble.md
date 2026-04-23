@@ -1,5 +1,5 @@
 ---
-permalink: /life/ramble/
+permalink: /ramble/
 title: ""
 author_profile: false
 sidebar: false

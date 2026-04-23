@@ -1,5 +1,5 @@
 ---
-permalink: /life/travel/
+permalink: /travel/
 title: ""
 author_profile: false
 sidebar: false
