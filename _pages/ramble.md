@@ -3,7 +3,8 @@ permalink: /life/ramble/
 title: "✨ Ramble"
 author_profile: false
 sidebar: false
-layout: default
+layout: single
+class: ramble-screen
 ---
 
 <section class="ramble-screen">

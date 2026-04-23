@@ -5,6 +5,8 @@ author_profile: false
 sidebar: false
 layout: single
 classes:
-  - travel-full
+  - travel-screen
 ---
-{% include travel-map.html %}
+<section class="travel-screen" aria-label="Interactive travel map">
+  {% include travel-map.html %}
+</section>

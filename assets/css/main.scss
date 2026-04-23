@@ -84,6 +84,17 @@
   box-sizing: border-box;
 }
 
+/* Remove title/meta vertical “blank space” for travel page */
+.page.travel-full .page__title,
+.page.travel-full .page__meta,
+.page.travel-full .page__lead {
+  display: none !important;
+}
+
+.page.travel-full .page__inner-wrap > header {
+  display: none !important;
+}
+
 /* Edge-to-edge map + legend (same breakout pattern as .life-bands) */
 .page.travel-full #travel-map-root,
 .page.travel-full .travel-map-legend {
@@ -93,6 +104,22 @@
   padding-left: 1rem;
   padding-right: 1rem;
   box-sizing: border-box;
+}
+
+/* ===== Travel (layout: default): full-screen section like /life/ ===== */
+.travel-screen {
+  width: 100vw;
+  height: 100vh;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 0 1rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: stretch;
+}
+
+.travel-screen #travel-map-root {
+  flex: 1;
 }
 
 /* ===== Ramble standalone full-screen section (layout: default) ===== */

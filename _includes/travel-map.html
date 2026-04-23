@@ -18,6 +18,12 @@
 >
   <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits and city pins"></div>
 
+  <div class="travel-map-legend" aria-label="Map legend">
+    <span><i class="swatch-visited" aria-hidden="true"></i> Visited Country ✔ </span>
+    <span><i class="swatch-other" aria-hidden="true"></i> Yet to explore 🧐 </span>
+    <span><i class="swatch-city" aria-hidden="true"></i> City pin 🚩</span>
+  </div>
+
   <div id="travel-map-popup" class="travel-map-popup" hidden aria-hidden="true">
     <button type="button" class="travel-map-popup__backdrop" aria-label="Close details"></button>
     <div
@@ -32,12 +38,6 @@
       <div id="travel-map-panel" class="travel-map-panel" aria-live="polite"></div>
     </div>
   </div>
-</div>
-
-<div class="travel-map-legend">
-  <span><i class="swatch-visited" aria-hidden="true"></i> Visited Country ✔ </span>
-  <span><i class="swatch-other" aria-hidden="true"></i> Yet to explore 🧐 </span>
-  <span><i class="swatch-city" aria-hidden="true"></i> City pin 🚩</span>
 </div>
 
 <script type="application/json" id="travel-visits-json">
