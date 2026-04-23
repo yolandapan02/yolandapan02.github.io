@@ -1,6 +1,6 @@
 ---
 permalink: /life/travel/
-title: "✈️ Travel & Places"
+title: "🗺️ Marco Polo"
 author_profile: false
 sidebar: false
 classes: wide

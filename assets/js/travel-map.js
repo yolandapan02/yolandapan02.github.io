@@ -204,7 +204,7 @@
     }
   }
 
-  function addCityMarkers(map, cities, panel) {
+  function addCityMarkers(map, cities, panel, afterRender) {
     var group = L.layerGroup();
     cities.forEach(function (c) {
       var m = L.circleMarker([c.lat, c.lng], CITY_MARKER);
@@ -212,6 +212,7 @@
       m.on("click", function (e) {
         L.DomEvent.stopPropagation(e);
         renderCityPanel(panel, c);
+        if (typeof afterRender === "function") afterRender();
       });
       m.addTo(group);
     });
@@ -226,8 +227,32 @@
     }
     var root = document.getElementById("travel-map-root");
     var mapEl = document.getElementById("travel-map");
+    var popup = document.getElementById("travel-map-popup");
     var panel = document.getElementById("travel-map-panel");
-    if (!root || !mapEl || !panel) return;
+    if (!root || !mapEl || !popup || !panel) return;
+
+    var closeBtn = popup.querySelector(".travel-map-popup__close");
+    var backdrop = popup.querySelector(".travel-map-popup__backdrop");
+
+    function openDetailPopup() {
+      popup.removeAttribute("hidden");
+      if (closeBtn && typeof closeBtn.focus === "function") {
+        closeBtn.focus();
+      }
+    }
+
+    function closeDetailPopup() {
+      popup.setAttribute("hidden", "");
+    }
+
+    if (backdrop) backdrop.addEventListener("click", closeDetailPopup);
+    if (closeBtn) closeBtn.addEventListener("click", closeDetailPopup);
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      if (popup.hasAttribute("hidden")) return;
+      e.preventDefault();
+      closeDetailPopup();
+    });
 
     var geoUrl = root.getAttribute("data-geojson");
     if (!geoUrl) return;
@@ -271,13 +296,14 @@
                 var iso = getIso(props);
                 var name = props.NAME || props.ADMIN || iso;
                 renderCountryPanel(panel, name, iso, visitsByIso[iso], citiesByIso[iso]);
+                openDetailPopup();
               },
             });
           },
         }).addTo(map);
 
         /* Markers after polygons so pins stay clickable on top of filled countries. */
-        if (cities.length) addCityMarkers(map, cities, panel);
+        if (cities.length) addCityMarkers(map, cities, panel, openDetailPopup);
 
         try {
           var b = layer.getBounds();
@@ -293,6 +319,7 @@
         console.error(err);
         panel.innerHTML =
           "<h2>Map data</h2><p>Could not load country boundaries. Check the GeoJSON path and network.</p>";
+        openDetailPopup();
       });
   }
 

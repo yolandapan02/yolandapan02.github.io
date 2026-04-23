@@ -3,12 +3,12 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
 <link rel="stylesheet" href="{{ base_path }}/assets/css/travel-map.css" />
 
-<p class="notice--info">
+<!--<p class="notice--info">
   <strong>Countries</strong> — click a region for country-level notes. <strong>Cities</strong> — red
   pins use <code>_data/travel_cities.yml</code> (each entry needs <code>lat</code>, <code>lng</code>,
   and optional <code>country_iso</code> so the country highlights). Country list:
   <code>_data/travel_visits.yml</code>. Rebuild the site after editing data files.
-</p>
+</p> -->
 
 <div
   id="travel-map-root"
@@ -16,16 +16,27 @@
   data-geojson="{{ base_path }}/assets/geo/ne_110m_admin_0_countries.geojson"
 >
   <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits and city pins"></div>
-  <aside id="travel-map-panel" class="travel-map-panel" aria-live="polite">
-    <h2>Details</h2>
-    <p>Click a country or a red city pin for notes and links.</p>
-  </aside>
+
+  <div id="travel-map-popup" class="travel-map-popup" hidden>
+    <button type="button" class="travel-map-popup__backdrop" aria-label="Close details"></button>
+    <div
+      class="travel-map-popup__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Travel details"
+    >
+      <div class="travel-map-popup__toolbar">
+        <button type="button" class="travel-map-popup__close" aria-label="Close">&times;</button>
+      </div>
+      <div id="travel-map-panel" class="travel-map-panel" aria-live="polite"></div>
+    </div>
+  </div>
 </div>
 
 <div class="travel-map-legend">
-  <span><i class="swatch-visited" aria-hidden="true"></i> Country (logged)</span>
-  <span><i class="swatch-other" aria-hidden="true"></i> Other</span>
-  <span><i class="swatch-city" aria-hidden="true"></i> City pin</span>
+  <span><i class="swatch-visited" aria-hidden="true"></i> ✔ Visited Country </span>
+  <span><i class="swatch-other" aria-hidden="true"></i> 🧐 Yet to explore </span>
+  <span><i class="swatch-city" aria-hidden="true"></i> 🚩 City pin </span>
 </div>
 
 <script type="application/json" id="travel-visits-json">
