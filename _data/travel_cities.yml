@@ -7,7 +7,7 @@
 # =========================
 # UNITED STATES (USA)
 # =========================
-- name: Chicago
+- name: Chicago, IL
   lat: 41.8781
   lng: -87.6298
   country_iso: USA
@@ -17,7 +17,6 @@
   # journals:
   #   - label: "Winter in the Loop"
   #     url: "/posts/some-slug/"
-
 
 - name: New Orleans, LA
   lat: 29.9511
@@ -92,6 +91,10 @@
   lng: -77.0369
   country_iso: USA
 
+- name: Champaign, IL
+  lat: 40.1164
+  lng: -88.2434
+  country_iso: USA
 
 # =========================
 # CANADA (CAN)
@@ -108,6 +111,11 @@
 - name: Bangkok
   lat: 13.7563
   lng: 100.5018
+  country_iso: THA
+
+- name: Pattaya
+  lat: 12.9236
+  lng: 100.8825
   country_iso: THA
 
 # =========================
