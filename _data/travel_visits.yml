@@ -1,0 +1,17 @@
+# Visited countries for /life/travel/ map.
+# iso_a3: three-letter code from Natural Earth (same as ISO 3166-1 alpha-3), e.g. USA, CHN, FRA.
+# trips: optional list of visits (free-text fields you can phrase however you like).
+# journals: optional links to posts or pages on this site (use root-relative URLs).
+
+- iso_a3: USA
+  trips:
+    - dates: "2022–present"
+      notes: "Grad school — Chicago"
+  # journals:
+  #   - label: "Chicago diary"
+  #     url: "/posts/your-post-slug/"
+
+- iso_a3: CHN
+  trips:
+    - dates: "Before 2022"
+      notes: "Home country"

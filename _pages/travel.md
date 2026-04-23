@@ -2,6 +2,10 @@
 permalink: /life/travel/
 title: "✈️ Travel & Places"
 author_profile: false
-sidebar: false 
+sidebar: false
+classes: wide
 ---
-This site is a work in progress...
+
+Explore where I have been. Country shapes and names come from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
+
+{% include travel-map.html %}

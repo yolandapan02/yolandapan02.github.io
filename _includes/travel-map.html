@@ -1,0 +1,33 @@
+{% include base_path %}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="{{ base_path }}/assets/css/travel-map.css" />
+
+<p class="notice--info">
+  Click a country to see visit notes and links. Visited countries are highlighted in blue; edit
+  <code>_data/travel_visits.yml</code> and rebuild the site to update what appears here.
+</p>
+
+<div
+  id="travel-map-root"
+  class="travel-map-wrap"
+  data-geojson="{{ base_path }}/assets/geo/ne_110m_admin_0_countries.geojson"
+>
+  <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits"></div>
+  <aside id="travel-map-panel" class="travel-map-panel" aria-live="polite">
+    <h2>Details</h2>
+    <p>Click a country on the map to see visit notes and journal links.</p>
+  </aside>
+</div>
+
+<div class="travel-map-legend">
+  <span><i class="swatch-visited" aria-hidden="true"></i> Logged visit</span>
+  <span><i class="swatch-other" aria-hidden="true"></i> Other</span>
+</div>
+
+<script type="application/json" id="travel-visits-json">
+{{ site.data.travel_visits | jsonify }}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ base_path }}/assets/js/travel-map.js"></script>
