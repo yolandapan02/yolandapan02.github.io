@@ -167,14 +167,10 @@
   lng: 114.3193
   country_iso: CHN
 
-
-# =========================
-# HONG KONG (HKG)
-# =========================
 - name: Hong Kong
   lat: 22.3193
   lng: 114.1694
-  country_iso: HKG
+  country_iso: CHN
 
 
 # =========================
