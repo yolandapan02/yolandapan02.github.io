@@ -110,16 +110,6 @@
   lng: 100.5018
   country_iso: THA
 
-
-# =========================
-# SINGAPORE (SGP)
-# =========================
-- name: Singapore
-  lat: 1.3521
-  lng: 103.8198
-  country_iso: SGP
-
-
 # =========================
 # VIETNAM (VNM)
 # =========================
@@ -209,3 +199,19 @@
   lat: 40.8244
   lng: 140.7403
   country_iso: JPN
+
+# =========================
+# SINGAPORE (SGP)
+# =========================
+- name: Singapore
+  lat: 1.3521
+  lng: 103.8198
+  country_iso: SGP
+
+# =========================
+# INDONESIA (IDN)
+# =========================
+- name: Denpasar, Bali
+  lat: -8.6705
+  lng: 115.2126
+  country_iso: IDN
