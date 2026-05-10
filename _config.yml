@@ -34,7 +34,7 @@ repository               : "yolandapan02/yolandapan02.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile-s.png"
+  avatar           : "profile-s_filter.png"
   name             : "Xinyue (Yolanda) Pan"
   pronouns         : # "she/her/hers"  
   bio              : "MACSS @ UChicago"
