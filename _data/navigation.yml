@@ -23,9 +23,15 @@ main:
   # - title: "Blog Posts"
   #   url: /year-archive/
     
-  - title: "CV"
-    url: "https://docs.google.com/document/d/1JoZ6xXIU5DWeqvKJjIozlFVUdl4u0P6F/edit?usp=sharing&ouid=108658775313768618181&rtpof=true&sd=true"
-    
+  # - title: "CV"
+  #  url: "https://docs.google.com/document/d/1JoZ6xXIU5DWeqvKJjIozlFVUdl4u0P6F/edit?usp=sharing&ouid=108658775313768618181&rtpof=true&sd=true"
+
+  - title: "Research"
+    url: /research/
+
+  # - title: "Artwork"
+  #   url: /paints/
+
   # - title: "CV"
   #   url: /cv-json/
     

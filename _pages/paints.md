@@ -1,11 +1,12 @@
 ---
-layout: gallery
-permalink: /life/paints/
+layout: default
+permalink: /paints/
 title: "🎨 Paintings"
-author_profile: true
-hide_title: true
+author_profile: false
 ---
+
 # 🎨 Paintings & Sketches
+
 <style>
   /* Scope so theme can't fight it */
   .y-gallery .gallery-grid{
@@ -57,6 +58,8 @@ hide_title: true
     font-size:.95em;
   }
 </style>
+
+{% include base_path %}
 
 <section class="y-gallery">
   <div class="gallery-grid">

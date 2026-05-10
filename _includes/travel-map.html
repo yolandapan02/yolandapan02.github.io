@@ -1,0 +1,52 @@
+{% include base_path %}
+{% comment %}Country/city text: _data/travel_visits.yml, _data/travel_cities.yml — rebuild after edits.{% endcomment %}
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="{{ base_path }}/assets/css/travel-map.css" />
+
+<!--<p class="notice--info">
+  <strong>Countries</strong> — click a region for country-level notes. <strong>Cities</strong> — red
+  pins use <code>_data/travel_cities.yml</code> (each entry needs <code>lat</code>, <code>lng</code>,
+  and optional <code>country_iso</code> so the country highlights). Country list:
+  <code>_data/travel_visits.yml</code>. Rebuild the site after editing data files.
+</p> -->
+
+<div
+  id="travel-map-root"
+  class="travel-map-wrap"
+  data-geojson="{{ base_path }}/assets/geo/ne_110m_admin_0_countries.geojson"
+>
+  <div id="travel-map" class="travel-map" role="img" aria-label="Interactive world map of visits and city pins"></div>
+
+  <div class="travel-map-legend" aria-label="Map legend">
+    <span><i class="swatch-visited" aria-hidden="true"></i> Visited Country ✔ </span>
+    <span><i class="swatch-other" aria-hidden="true"></i> Yet to explore 🧐 </span>
+    <span><i class="swatch-city" aria-hidden="true"></i> City pin 🚩</span>
+  </div>
+
+  <div id="travel-map-popup" class="travel-map-popup" hidden aria-hidden="true">
+    <button type="button" class="travel-map-popup__backdrop" aria-label="Close details"></button>
+    <div
+      class="travel-map-popup__dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Travel details"
+    >
+      <div class="travel-map-popup__toolbar">
+        <button type="button" class="travel-map-popup__close" aria-label="Close">&times;</button>
+      </div>
+      <div id="travel-map-panel" class="travel-map-panel" aria-live="polite"></div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="travel-visits-json">
+{% if site.data.travel_visits %}{{ site.data.travel_visits | jsonify }}{% else %}[]{% endif %}
+</script>
+
+<script type="application/json" id="travel-cities-json">
+{% if site.data.travel_cities %}{{ site.data.travel_cities | jsonify }}{% else %}[]{% endif %}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ base_path }}/assets/js/travel-map.js"></script>

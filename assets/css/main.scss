@@ -61,6 +61,117 @@
 .page.life-full .page__meta,
 .page.life-full .page__lead { display: none !important; }
 
+/* ===== Travel: full viewport width (avoid relying on :has()) ===== */
+.page.travel-full {
+  width: 100vw !important;
+  max-width: 100vw !important;
+  float: none !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.page.travel-full .page__inner-wrap,
+.page.travel-full .page__content {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.page.travel-full .page__inner-wrap {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
+/* Remove title/meta vertical “blank space” for travel page */
+.page.travel-full .page__title,
+.page.travel-full .page__meta,
+.page.travel-full .page__lead {
+  display: none !important;
+}
+
+.page.travel-full .page__inner-wrap > header {
+  display: none !important;
+}
+
+/* Edge-to-edge map + legend (same breakout pattern as .life-bands) */
+.page.travel-full #travel-map-root,
+.page.travel-full .travel-map-legend {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
+/* ===== Travel (layout: default): big map section ===== */
+.travel-screen {
+  width: 100vw;
+  /* shorter than full-screen by default */
+  height: min(75vh, 720px);
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 0 1rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.travel-screen__header {
+  flex: 0 0 auto;
+  padding: 1.25rem 0 0.75rem;
+}
+
+.travel-screen__title {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.1;
+}
+
+.travel-screen #travel-map-root {
+  flex: 1 1 auto;
+}
+
+@media (max-width: 768px) {
+  .travel-screen {
+    height: min(70vh, 620px);
+  }
+}
+
+/* ===== Ramble standalone full-screen section (layout: default) ===== */
+.ramble-screen {
+  width: 100vw;
+  min-height: calc(100vh - 4rem);
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 1.25rem;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, rgba(64, 45, 207, 0.12), rgba(67, 117, 209, 0.10));
+}
+
+.ramble-screen__inner {
+  width: 100%;
+  max-width: 900px;
+}
+
+.ramble-screen__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.05;
+}
+
+.ramble-screen__lead {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
 /* Fullscreen hero for Life page */
 .life-hero {
   position: relative;
@@ -131,8 +242,8 @@
 
 /* Colors per card */
 .band.paints  { background: #ff8a427e; } /* orange */
-.band.travel  { background: #4caf4f83; } /* green  */
-.band.random  { background: #3f51b57b; } /* blue   */
+.band.travel  { background: #4375d1d9; } /* blue  */
+.band.ramble  { background: #402dcf65; } /* purple */
 
 /* Responsive wrap */
 @media (max-width: 900px) {
