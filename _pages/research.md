@@ -102,7 +102,7 @@ I am generally interested in how social interactions, whether in person or media
   </p>
 
   <p class="meta">
-    <strong>Pan, X.</strong>, Park, J., &amp; Leong, Y. C. (accepted). LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information. In <i>Proceedings of the IEEE International Conference on Data Mining Workshops (ICDMW).</i>
+    <strong>Pan, X.</strong>, Park, J., & Leong, Y. C. (2025, November). LLM-based scoring of narrative memories reveals that emotional arousal enhances central information at the expense of peripheral information. In <i>2025 IEEE International Conference on Data Mining Workshops (ICDMW)</i> (pp. 128-136). IEEE.
   </p>
 
   <div class="research-buttons">
