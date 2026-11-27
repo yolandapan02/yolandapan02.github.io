@@ -24,9 +24,11 @@ I am generally interested in how social interactions, whether in person or media
 }
 .research-poster {
   flex: 0 0 190px;
+  align-self: flex-start;
 }
 .research-poster img,
 .research-poster .poster-placeholder {
+  display: block;
   width: 100%;
   border-radius: 10px;
   box-shadow: 0 2px 12px rgba(0,0,0,.15);
@@ -47,6 +49,8 @@ I am generally interested in how social interactions, whether in person or media
   flex: 1 1 auto;
 }
 .research-content h2 {
+  margin-top: 0;
+  padding-top: 0;
   font-size: 1.1rem;
   margin-bottom: .4rem;
   line-height: 1.5;
