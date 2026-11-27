@@ -114,6 +114,8 @@ I am generally interested in how social interactions, whether in person or media
 </div>
 </div>
 
+{% comment %}Hidden for now: Working with Data Across Modalities{% endcomment %}
+{% comment %}
 <div class="research-card">
   <div class="research-poster">
     <img src="/images/data-processing-thumb.png" alt="Data pipeline overview">
@@ -169,5 +171,6 @@ I am generally interested in how social interactions, whether in person or media
     </p>
   </div>
 </div>
+{% endcomment %}
 
 </div>

@@ -29,8 +29,8 @@ main:
   - title: "Research"
     url: /research/
 
-  # - title: "Artwork"
-  #   url: /paints/
+  - title: "Paints"
+    url: /paints/
 
   # - title: "CV"
   #   url: /cv-json/
